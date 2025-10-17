@@ -1,19 +1,15 @@
-# Configuración del proyecto Skeleton Particle Middleware
-
-# Configuración de compilación
-PROJECT_NAME = skeleton_particle_middleware
-PROJECT_OS = osx
+# Configuración personalizada para TFI
+# Resolver problema con framework AGL
 
 # Configuración de addons
 ADDONS = ofxBox2d ofxOsc
 
-# Configuración de compilación
-DEBUG_CFLAGS = -g -O0
-RELEASE_CFLAGS = -O3
+# Configuración específica del proyecto
+DEBUG_CFLAGS += -g -O0 -DDEBUG
+RELEASE_CFLAGS += -O3 -DNDEBUG
 
-# Configuración específica de macOS
-ifeq ($(PROJECT_OS),osx)
-    ARCH = x86_64
-    CFLAGS += -arch $(ARCH)
-    LDFLAGS += -arch $(ARCH)
-endif
+# Configuración de compilación
+CFLAGS += -std=c++11
+
+# Configuración de enlazado - remover AGL que no existe en macOS moderno
+LDFLAGS = -framework Accelerate -framework AppKit -framework ApplicationServices -framework AVFoundation -framework AudioToolbox -framework Cocoa -framework CoreVideo -framework CoreAudio -framework CoreMedia -framework CoreFoundation -framework CoreServices -framework Metal -framework Foundation -framework IOKit -framework OpenGL -framework QuartzCore -framework Security -framework SystemConfiguration

@@ -1,22 +1,13 @@
-# Makefile para Skeleton Particle Middleware
+# Makefile para TFI - Integración Skeleton + Flow Fields
 
 # Configuración básica
-PROJECT_NAME = skeleton_particle_middleware
-PROJECT_OS = osx
+PROJECT_NAME = TFI
+
+# Incluir configuración personalizada
+include config.make
 
 # Incluir configuración de openFrameworks
 include $(OF_ROOT)/libs/openFrameworksCompiled/project/makefileCommon/compile.project.mk
-
-# Configuración específica del proyecto
-DEBUG_CFLAGS += -g -O0 -DDEBUG
-RELEASE_CFLAGS += -O3 -DNDEBUG
-
-# Configuración de addons
-ADDONS = ofxBox2d ofxOsc
-
-# Configuración de compilación
-CFLAGS += -std=c++11
-LDFLAGS += -framework OpenGL -framework GLUT
 
 # Reglas de compilación
 all: $(PROJECT_NAME)
@@ -29,8 +20,4 @@ clean:
 	@echo "Cleaning $(PROJECT_NAME)..."
 	rm -rf $(OBJ) $(PROJECT_NAME)
 
-install: $(PROJECT_NAME)
-	@echo "Installing $(PROJECT_NAME)..."
-	cp $(PROJECT_NAME) $(OF_ROOT)/apps/$(PROJECT_NAME)/
-
-.PHONY: all clean install
+.PHONY: all clean

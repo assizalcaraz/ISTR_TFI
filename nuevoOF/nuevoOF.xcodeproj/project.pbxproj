@@ -1,0 +1,4691 @@
+{
+	"_OFProjectGeneratorVersion": "0.103.0",
+	"archiveVersion": "1",
+	"classes": {},
+	"objectVersion": "54",
+	"objects": {
+		"001DABA6-68F8-40D6-94B4-44CFB0017D91": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_pymath.h",
+			"sourceTree": "<group>"
+		},
+		"0201EDAF-66EC-4022-BEBF-CAE918807ABA": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxMediaPipeTracker.cpp",
+			"sourceTree": "<group>"
+		},
+		"02712742-AAA4-44E6-B0B3-46258751AD3A": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2BlockAllocator.h",
+			"sourceTree": "<group>"
+		},
+		"029E5F10-3270-403C-A4AE-493B7E09EF46": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2ParticleAssembly.cpp",
+			"sourceTree": "<group>"
+		},
+		"033C3272-EB6E-41EC-A8B2-8A676040CABC": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "matrix.h",
+			"sourceTree": "<group>"
+		},
+		"046512DD-B140-46C7-8A93-786DA0657F21": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "import.h",
+			"sourceTree": "<group>"
+		},
+		"04D3DC81-CBD5-480A-9B21-FDD4F5D0E458": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "OscReceivedElements.h",
+			"sourceTree": "<group>"
+		},
+		"05879218-015A-4554-B2A4-DC7A1B701861": {
+			"children": [
+				"B5188685-F8A2-4A8B-9D4A-FBEE838C5DC4"
+			],
+			"isa": "PBXGroup",
+			"name": "oscpack",
+			"path": "oscpack",
+			"sourceTree": "<group>"
+		},
+		"0647B6A4-3755-4108-BCE4-B90BDEF0D82A": {
+			"fileRef": "D7C46602-9C58-4655-A1F0-1BEB84A8BA29",
+			"isa": "PBXBuildFile"
+		},
+		"06BA596A-B8F7-4B25-8A62-A292F5C756AE": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2DistanceJoint.h",
+			"sourceTree": "<group>"
+		},
+		"06CFD73A-064B-49EB-BE4F-42C827C36CB6": {
+			"children": [
+				"FC4AD9E2-4EC9-4695-8DF4-06C55B931720",
+				"A19EF8B0-EF0F-4129-8FEF-B96717DCBAE1",
+				"0AE277FD-3722-4A4C-BAB1-28B10409FA8E",
+				"AADE4978-2623-4BF2-A9BA-42292C92CCB9",
+				"916F7DFE-62BB-4DE9-A42B-BBDEC6FCDFEA",
+				"F1DD400A-1FE4-4540-9EE8-8B86F0F40796",
+				"20F24896-B5A3-45D9-80E9-776639E76418",
+				"46539952-D107-4C3E-8337-A94BAA32CE8F",
+				"4FE97197-68E0-442E-81DD-AA693085111F",
+				"4F953D6D-212E-4A6F-83BF-C9E63AD49455",
+				"CA9310E6-3687-4151-90D9-32B815287439",
+				"5B0C10D1-0955-46A4-A113-39D0C5890FA8",
+				"A0750C0E-DFB3-4C12-B2FF-75DF38CCA330",
+				"64CF2EBF-F3F5-460C-95D9-3A70BD0053F7",
+				"E6628FBB-5D7F-4832-93CA-38B8876B7547",
+				"C522BF3F-87BE-476B-BA18-B8F819CDAE96",
+				"180BF1A8-D319-4EDD-9A44-43530A451438",
+				"7C76C590-E6A1-4699-97B1-8B20C3DEC8E0",
+				"1DC9F023-5626-4F31-B17F-B0012F255AEB",
+				"77D82A03-B9D9-46C8-A446-8FCEE8F0F526",
+				"DBC7A06A-E771-475C-8AF3-BCAE444800B4",
+				"19C3A7E6-A687-40EA-A250-0DB9D5DDB550",
+				"81F700D5-6712-4E33-856C-BC568247CF86",
+				"8F56C85A-EB4C-4A28-972D-055C87C310D2",
+				"B00E2E0E-6C74-4878-A911-0A4625FCD0B9",
+				"93D4BED4-3584-4CF5-A595-4B71BF82EBD2",
+				"E071AD1A-AF70-4C2D-BE79-6DCE5FCC4FB3",
+				"7BEC50B3-336F-4506-BD7B-E9A47CDC6EAB",
+				"6B4061B9-6AEF-4BF6-A41F-DCDE93C0038F",
+				"F03D9F2F-5F58-40FB-965F-AADC2ED21753",
+				"712A9E75-741B-427A-AC96-23EDDCF76F5A",
+				"FC988C92-0026-484E-94D2-F4FF224CB43B",
+				"43DB91DD-43DC-4666-B756-6C4BC360CD7F",
+				"14318C52-4C50-4D92-9B0F-5A428E0A641F",
+				"8210B872-A3CA-443C-B21A-23C67E2185C8",
+				"9574BB1F-A5B1-4C8D-A791-3C6BE5F541DE",
+				"6C465B58-9418-4431-BA74-40195A9A7A6B",
+				"88A8AF68-B4BE-439C-A88F-CB5BE195D66D",
+				"108690E8-62ED-4ED6-A006-293EB5168AC1",
+				"A82B19B4-5297-47BF-8B31-7FC73BAAD936",
+				"1E4294F2-ADBC-469D-A668-2A446F73D99A",
+				"0F4DE16D-5073-4591-9CFA-08E2C3F172F8",
+				"7400ABF1-1698-4702-A2DD-D828C2A4328F",
+				"F012D380-C0ED-4553-922A-DCADCB818693",
+				"DA55C4E8-A425-439F-A806-4FEA698E03E5",
+				"D45D2198-41E1-41A0-8EF6-C8AD4B5C0F56",
+				"A93A19B7-2ABC-488D-8147-7BE820045534",
+				"FD50ED4C-AED2-49C9-9AA5-D15BA55298A3",
+				"11BF0040-26F0-4EE1-96CC-BC497D3EC215",
+				"238E4608-50BF-4DC7-B1B4-040F4736BD62",
+				"0739309D-6B86-4D71-A3E8-0EE24B8CE625",
+				"D67960AD-6CC5-4BAE-9DEE-B684CBE252BB",
+				"D89DD274-D1CD-436A-BC76-D2D4932A4C75",
+				"7B56B3D3-7EC9-4791-A705-D4D805AD61E7",
+				"3F7EEB52-922C-4DCB-B14C-55E02D2D85B6",
+				"6FC585B8-A396-4EDF-97EA-786B5DB5D987",
+				"4426566E-91F7-4CED-87B9-33BD6A738D2B",
+				"4CCD4DBA-E094-49A2-B518-F2A136A13E8F",
+				"26A89CC6-039A-42F2-B408-3F1E40180504",
+				"31A4AEC8-FA6D-479F-B0D2-8F0DBA4394A1",
+				"8A279A92-B978-462D-9EDA-6D4A224595B7",
+				"CB2D84DC-0A2A-4469-ABE2-168A4EDA939E",
+				"BFEE66A3-EF17-401E-9AC4-68C7572B076D",
+				"D3C0DB92-B4C4-40F1-95AB-79224BD2EBBD",
+				"EB53B0AB-9915-4D27-8A4B-E5BD595AFEE4",
+				"12E4F0EB-55C9-4727-AD6B-7E822DD7C74C",
+				"5C552B90-CA03-43B9-AB32-7C8D2EE7547F",
+				"69ED9128-E5F6-4633-9513-2C61AA96132B",
+				"EEB9558B-8DE5-47A1-9A1D-288614BAFFE4",
+				"37B68080-2E03-44BA-BC65-ED15B91DA2DD",
+				"74F10373-76D6-4237-8C50-55F0D43CB3D9",
+				"F7F56535-808D-44BD-82CD-316C2AFCD179",
+				"9BDA111A-BB91-47C9-B62A-1A2BA671A681",
+				"4654D8E7-9B99-463C-B6EA-8C794B1FBFF8",
+				"DA058F04-6F9A-4124-921A-C05B4BD0E3F6"
+			],
+			"isa": "PBXGroup",
+			"name": "python3.11",
+			"path": "python3.11",
+			"sourceTree": "<group>"
+		},
+		"0739309D-6B86-4D71-A3E8-0EE24B8CE625": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pymacconfig.h",
+			"sourceTree": "<group>"
+		},
+		"076E4FF5-A26F-4E79-A0FD-91EC7E75D217": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2StackQueue.h",
+			"sourceTree": "<group>"
+		},
+		"07F12E30-85AA-4BA5-AF79-42E93BCAC112": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxBox2dContactListener.h",
+			"sourceTree": "<group>"
+		},
+		"0A744258-6FB7-4ECA-B926-9DC25C992807": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxBox2dConvexPoly.cpp",
+			"sourceTree": "<group>"
+		},
+		"0AE277FD-3722-4A4C-BAB1-28B10409FA8E": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "bltinmodule.h",
+			"sourceTree": "<group>"
+		},
+		"0AF5979D-2D9D-4504-A7FB-87FC597CAA6B": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxMediaPipeFace.h",
+			"sourceTree": "<group>"
+		},
+		"0B6B6FB3-98A5-4042-89CA-CEBBC9777C44": {
+			"fileRef": "91A30933-3347-400E-B3EB-B2AB92EFE35E",
+			"isa": "PBXBuildFile"
+		},
+		"0CF33017-1185-46FC-A1F1-C90333C87785": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_warnings.h",
+			"sourceTree": "<group>"
+		},
+		"0DB1FBCC-5CBF-41AF-92C6-C25FCBFEF2A7": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "initconfig.h",
+			"sourceTree": "<group>"
+		},
+		"0F4A5AEA-0CEB-43A4-BE3B-9791D8F12AE7": {
+			"fileRef": "126553B0-BE16-4678-AD47-F82869043AD4",
+			"isa": "PBXBuildFile"
+		},
+		"0F4DE16D-5073-4591-9CFA-08E2C3F172F8": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pybuffer.h",
+			"sourceTree": "<group>"
+		},
+		"1017925C-1233-4DBD-BC90-343606319EEC": {
+			"children": [
+				"C2DEF2AB-93C7-4906-862F-14958D38D2A2",
+				"93B777FD-06C9-451F-AAB0-2C7EB9BB0181"
+			],
+			"isa": "PBXGroup",
+			"name": "FixedPoint",
+			"path": "FixedPoint",
+			"sourceTree": "<group>"
+		},
+		"108690E8-62ED-4ED6-A006-293EB5168AC1": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "osmodule.h",
+			"sourceTree": "<group>"
+		},
+		"1135E2F5-F54A-4E24-A657-1B41CFCDACE5": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxBox2dRender.h",
+			"sourceTree": "<group>"
+		},
+		"11BF0040-26F0-4EE1-96CC-BC497D3EC215": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pyhash.h",
+			"sourceTree": "<group>"
+		},
+		"122138C5-9C4D-49B3-A246-E24F1F672D9B": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxOscMessage.h",
+			"sourceTree": "<group>"
+		},
+		"126553B0-BE16-4678-AD47-F82869043AD4": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2Triangle.cpp",
+			"sourceTree": "<group>"
+		},
+		"12BAB7AF-69FD-41DC-A11F-63D40FB5DAA3": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_pylifecycle.h",
+			"sourceTree": "<group>"
+		},
+		"12E4F0EB-55C9-4727-AD6B-7E822DD7C74C": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "structseq.h",
+			"sourceTree": "<group>"
+		},
+		"13115F74-FF44-40CA-A12D-18B28D549BE9": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxBox2dEdge.h",
+			"sourceTree": "<group>"
+		},
+		"14193332-C7A6-4129-82CB-9E5AB9EB9BCE": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxBox2d.h",
+			"sourceTree": "<group>"
+		},
+		"14318C52-4C50-4D92-9B0F-5A428E0A641F": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "moduleobject.h",
+			"sourceTree": "<group>"
+		},
+		"145B0D4C-4975-4D91-813B-B1F8D38E121B": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2ContactManager.h",
+			"sourceTree": "<group>"
+		},
+		"1524C6B2-71FC-4470-9D26-46B93C01258B": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "stl.h",
+			"sourceTree": "<group>"
+		},
+		"152FAD25-E3F8-49E6-BB36-EF37C1510983": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2StackAllocator.h",
+			"sourceTree": "<group>"
+		},
+		"16ECA9AF-0C28-4F87-B4FC-33C18D75EBA0": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "Box2D.h",
+			"sourceTree": "<group>"
+		},
+		"17010AFD-658E-424D-8F98-7FDEBBCABDAD": {
+			"fileRef": "DB1F050E-AA52-4F63-880B-04B8EDCBB351",
+			"isa": "PBXBuildFile"
+		},
+		"171C977B-59AF-4BC4-8C3A-8A09D39CDD36": {
+			"fileRef": "3F9AABD3-B9AA-44D7-9FE3-8234B9BD0A20",
+			"isa": "PBXBuildFile"
+		},
+		"17DBBA3B-2BE5-4C56-B0A0-2F6039E82A13": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2DynamicTree.h",
+			"sourceTree": "<group>"
+		},
+		"180BF1A8-D319-4EDD-9A44-43530A451438": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "errcode.h",
+			"sourceTree": "<group>"
+		},
+		"18ED0BE9-046D-42D6-8476-55005745D988": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "folder",
+			"name": "data",
+			"path": "bin/data",
+			"sourceTree": "SOURCE_ROOT"
+		},
+		"191CD6FA2847E21E0085CBB6": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "text.plist.entitlements",
+			"path": "of.entitlements",
+			"sourceTree": "<group>"
+		},
+		"191EF70929D778A400F35F26": {
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "folder",
+			"name": "openFrameworks",
+			"path": "/Users/joseassizalcarazbaxter/Documents/UNA/POSGRADO/2025_1/PyA/of_v0.12.1_osx_release/libs/openFrameworks",
+			"sourceTree": "<absolute>"
+		},
+		"199BDF5E-4393-49AE-B434-863A60F8473E": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2SlabAllocator.h",
+			"sourceTree": "<group>"
+		},
+		"19B789C429E5AB4A0082E9B8": {
+			"alwaysOutOfDate": "1",
+			"buildActionMask": "2147483647",
+			"files": [],
+			"inputFileListPaths": [],
+			"inputPaths": [],
+			"isa": "PBXShellScriptBuildPhase",
+			"outputFileListPaths": [],
+			"outputPaths": [],
+			"runOnlyForDeploymentPostprocessing": "0",
+			"shellPath": "/bin/sh",
+			"shellScript": "\"$OF_PATH/scripts/osx/xcode_project.sh\"\n",
+			"showEnvVarsInLog": "0"
+		},
+		"19C3A7E6-A687-40EA-A250-0DB9D5DDB550": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "frameobject.h",
+			"sourceTree": "<group>"
+		},
+		"1AE0BC3A-5384-4114-AD7C-ECC36FCC9CDA": {
+			"fileRef": "65EF45DD-2B39-4A95-AF46-22854A733412",
+			"isa": "PBXBuildFile"
+		},
+		"1B0DB31A-4C82-46BE-A089-5EA4D50388F6": {
+			"fileRef": "AD1FAF02-F7EC-4A0E-B8DF-7CA4FED579EE",
+			"isa": "PBXBuildFile"
+		},
+		"1B471E6D-E432-416D-A8EB-83CE3725204A": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "OscOutboundPacketStream.cpp",
+			"sourceTree": "<group>"
+		},
+		"1B55F606-D4A0-46CC-A533-C91FE3FED1B8": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "sysmodule.h",
+			"sourceTree": "<group>"
+		},
+		"1B90167F-B3AC-4C92-9C46-D6B0B5C03933": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2PulleyJoint.h",
+			"sourceTree": "<group>"
+		},
+		"1BD45D3D-8B55-4362-B502-AC7B7255AD3E": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "unicodeobject.h",
+			"sourceTree": "<group>"
+		},
+		"1C834ABE-D73C-44ED-B620-11BA94411D8B": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2CircleContact.h",
+			"sourceTree": "<group>"
+		},
+		"1D26EE9C-F87A-4A9D-82F1-F9303FDC94E0": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2ParticleSystem.h",
+			"sourceTree": "<group>"
+		},
+		"1DC9F023-5626-4F31-B17F-B0012F255AEB": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "fileobject.h",
+			"sourceTree": "<group>"
+		},
+		"1E4294F2-ADBC-469D-A668-2A446F73D99A": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "py_curses.h",
+			"sourceTree": "<group>"
+		},
+		"1E989AF7-ACC7-47BF-9BCF-530F36900D41": {
+			"children": [
+				"AE5F17BD-429B-451D-B9EE-5A72C62470B9",
+				"AFE713AE-ABFE-4FC6-BA56-3825F4B182DD",
+				"A84DB0B3-EE8A-45EA-B2B0-8AEBDB5C97C6",
+				"69FF1F45-296A-4E02-A51B-D22F6E40C76B",
+				"3F9AABD3-B9AA-44D7-9FE3-8234B9BD0A20",
+				"1C834ABE-D73C-44ED-B620-11BA94411D8B",
+				"2F21AA73-44F7-41AE-A77E-30E4BDBC0212",
+				"3B8C5A22-0643-41B6-A80F-039D3A1D3076",
+				"C93135D2-C802-486C-AECA-650F8657ADD8",
+				"F717CA5E-7942-467A-ABD1-BECCEA806532",
+				"E18BD1CB-E327-4830-9BD3-4D73EE6835E6",
+				"5EA22A70-3505-40BF-9070-C68827F6A661",
+				"92B91388-E252-4091-A289-F625C908368B",
+				"605E6E1A-A7B6-47A1-88E1-CACCFEA28465",
+				"F3CC6E1A-67E2-4DBE-A912-5EFBB2522228",
+				"E78A1C8D-A994-46E6-A9EE-4734ACEA71C4",
+				"5D1848E4-8C0F-471D-A0B6-43E255747E4B",
+				"55F251D2-D13B-49F2-A0D6-D9CA3CCA7F04"
+			],
+			"isa": "PBXGroup",
+			"name": "Contacts",
+			"path": "Contacts",
+			"sourceTree": "<group>"
+		},
+		"1EF07148-F553-4903-A827-6A9C03364028": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2FreeList.h",
+			"sourceTree": "<group>"
+		},
+		"1F092DA9-EE7B-44DD-B1F0-615C80AEFDBB": {
+			"fileRef": "DCE08E93-3774-4FB8-AEBA-16BC3110B62E",
+			"isa": "PBXBuildFile"
+		},
+		"209E520F-3AFE-4D0E-A9FB-C456179BD192": {
+			"children": [
+				"A313C07C-A72E-4FD1-8851-E8279BD0999C",
+				"0AF5979D-2D9D-4504-A7FB-87FC597CAA6B",
+				"88F60B54-C207-45A6-9943-FEE0CF870CE8",
+				"EAA3191F-5726-4377-B4D9-7AD129C612FC",
+				"C021DE09-D83F-4D19-9367-C3A321DB401A",
+				"B7971BEF-4258-44ED-86EA-6D080695ADB0",
+				"572C2B19-0719-49D0-86D2-16AE24E5FCF1",
+				"23126943-02AF-4367-B183-F72A8031097B",
+				"EEF91D3D-5983-44FD-A10C-966B914C0DF7",
+				"9A1263A1-CBA0-480D-B511-566356B8DF3C",
+				"6601C798-71BF-42BB-8699-DA82A8DEDDB7",
+				"97F0C1FB-38B1-4DBA-916B-0478FAC4AE34",
+				"D08C60DF-B07C-473F-A39D-D5CA7F6AD727",
+				"6C9DFEEC-F8F0-4592-885E-47BCB02F02E0",
+				"BB64ED2F-F48C-4D64-8C7B-5650CA822AD3",
+				"8197BD99-897E-447F-AAA6-9FEA8EA9C7C1",
+				"CE46E372-A7F5-4019-AFC9-C23594BE0EA2",
+				"399288CB-DF2B-40BD-B520-2130B30B427E",
+				"EA5B4333-0F37-426F-90EE-223E410CA756",
+				"37E843D1-474F-4472-9A25-25D2F8C56015",
+				"339B146C-0FD8-4110-9574-089152A33EFD",
+				"74208909-8E48-4A36-A0DC-D46508851B0E",
+				"D83DA304-4B88-4C39-80AB-96126F89A3C7",
+				"71B8264A-5292-4FB4-BF5D-1CD381C9314C",
+				"0201EDAF-66EC-4022-BEBF-CAE918807ABA",
+				"F4966B82-5613-4551-9CB4-5E85C2903EA4",
+				"B605BD6E-0F43-478E-9465-3AD5D95C8068",
+				"A5E2626A-B54D-41EA-8784-D8092DB556E3"
+			],
+			"isa": "PBXGroup",
+			"name": "src",
+			"path": "src",
+			"sourceTree": "<group>"
+		},
+		"20F24896-B5A3-45D9-80E9-776639E76418": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ceval.h",
+			"sourceTree": "<group>"
+		},
+		"21227827-652E-47BB-957A-967EEAF1FB02": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxOscSender.h",
+			"sourceTree": "<group>"
+		},
+		"21F48F6F-8936-44AE-85E2-B274C34320FB": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_long.h",
+			"sourceTree": "<group>"
+		},
+		"230C61E5-B7AA-4A11-9B75-63AB8A2C833E": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "stl_bind.h",
+			"sourceTree": "<group>"
+		},
+		"23126943-02AF-4367-B183-F72A8031097B": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxMediaPipeHand.h",
+			"sourceTree": "<group>"
+		},
+		"238E4608-50BF-4DC7-B1B4-040F4736BD62": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pylifecycle.h",
+			"sourceTree": "<group>"
+		},
+		"23C62127-BFEC-44F2-91FA-29D297F18718": {
+			"fileRef": "6BE12D32-517C-4DC9-8C13-468CCAAD81BB",
+			"isa": "PBXBuildFile"
+		},
+		"242D19C2-AE50-4083-99E0-62048F99D9AA": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "options.h",
+			"sourceTree": "<group>"
+		},
+		"24588418-5CF9-40F4-AEF7-FB0544A390F1": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "bytesobject.h",
+			"sourceTree": "<group>"
+		},
+		"24662453-23BE-4D1D-8335-6122212FEA2B": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ceval.h",
+			"sourceTree": "<group>"
+		},
+		"24AF2B2B-A5B4-4891-AC33-35B954D08CBD": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_import.h",
+			"sourceTree": "<group>"
+		},
+		"2584BFCA-8E7A-41C4-B032-3BF8E6B3BF16": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "triangle.cpp",
+			"sourceTree": "<group>"
+		},
+		"2644E9A6-3920-491B-BDF1-F0320D05739E": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_parser.h",
+			"sourceTree": "<group>"
+		},
+		"26A89CC6-039A-42F2-B408-3F1E40180504": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pythonrun.h",
+			"sourceTree": "<group>"
+		},
+		"26EC8E04-21C7-4669-97A3-10DD1196D392": {
+			"fileRef": "DAA1B9C6-8338-430D-B4A6-E8B138462156",
+			"isa": "PBXBuildFile"
+		},
+		"28104569-BC6E-4701-985F-080B3448D7DD": {
+			"children": [
+				"532947CA-9F10-4070-AC12-585F503A07E6",
+				"033C3272-EB6E-41EC-A8B2-8A676040CABC",
+				"D3C555FD-8E5E-4839-8429-9F232B2EAD54"
+			],
+			"isa": "PBXGroup",
+			"name": "eigen",
+			"path": "eigen",
+			"sourceTree": "<group>"
+		},
+		"281466B3-2F36-428E-BF73-D0C599829821": {
+			"children": [
+				"36A061AB-6364-4E15-BA7A-7E87416543FA"
+			],
+			"isa": "PBXGroup",
+			"name": "Utilities",
+			"path": "Utilities",
+			"sourceTree": "<group>"
+		},
+		"290BA55C-A1D0-4B6A-828B-53077CB0D213": {
+			"fileRef": "A539D77A-653A-47B0-90D2-B1CBDCEC047D",
+			"isa": "PBXBuildFile"
+		},
+		"29548823-BDA4-4860-895A-8F03B98FB033": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "NetworkingUtils.h",
+			"sourceTree": "<group>"
+		},
+		"2995C99E-DF53-4C58-A64B-327AC49A3A57": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_floatobject.h",
+			"sourceTree": "<group>"
+		},
+		"29CF84EB-3523-46DF-AA01-B8D6BDF1B885": {
+			"fileRef": "F4899F10-3DB8-45B1-BEB2-D24F909B8CE6",
+			"isa": "PBXBuildFile"
+		},
+		"2AF0D902-4510-45B6-8FF9-FDDE5A7A72EC": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "dictobject.h",
+			"sourceTree": "<group>"
+		},
+		"2B09F4C2-3AB4-4A5C-8187-EAD25586A1EB": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2Settings.h",
+			"sourceTree": "<group>"
+		},
+		"2B4076C7-389C-4D7D-A2D8-B881D0976A60": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxOscBundle.cpp",
+			"sourceTree": "<group>"
+		},
+		"2F21AA73-44F7-41AE-A77E-30E4BDBC0212": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2Contact.cpp",
+			"sourceTree": "<group>"
+		},
+		"2F547132-5F68-45ED-8BC0-1F49C283BA4E": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2VoronoiDiagram.h",
+			"sourceTree": "<group>"
+		},
+		"2FC9323E-3A13-4243-92C0-049A8E7334BA": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_code.h",
+			"sourceTree": "<group>"
+		},
+		"2FD3DA8F-6375-487D-9C96-DC94C72211C1": {
+			"children": [
+				"6BE12D32-517C-4DC9-8C13-468CCAAD81BB",
+				"02712742-AAA4-44E6-B0B3-46258751AD3A",
+				"402ACCC1-76EE-4C35-A1FC-7B1AD56C2A0D",
+				"4AE0EB99-ADBD-4A8C-BEC5-C1BB1119879E",
+				"99C73DC1-244B-4576-858B-C87E48091224",
+				"1EF07148-F553-4903-A827-6A9C03364028",
+				"F5804B0B-E0D6-498B-A15E-E0C6662AE155",
+				"991389C0-D2B9-4579-BD9B-C39BE72C2AEE",
+				"E1118393-C4C6-4E11-81D2-E8923B3B544A",
+				"95E33730-1D13-4048-800C-E9E7005B4A89",
+				"39D39FDB-DB4C-4513-AF20-F2A319981E54",
+				"729FC169-F274-4FFF-9A54-078F31EC82F1",
+				"2B09F4C2-3AB4-4A5C-8187-EAD25586A1EB",
+				"199BDF5E-4393-49AE-B434-863A60F8473E",
+				"C82CC4C2-5A3E-484D-AD65-2708D77DAC3F",
+				"152FAD25-E3F8-49E6-BB36-EF37C1510983",
+				"A539D77A-653A-47B0-90D2-B1CBDCEC047D",
+				"B4DBEC3A-EEFC-4A83-BED3-DEF3A8A8D14E",
+				"CC4DDBF9-49A0-4A41-A0D6-19ECAB90A98D",
+				"4E6C0E6E-20E1-488B-94A6-419D528FA41B",
+				"AD1FAF02-F7EC-4A0E-B8DF-7CA4FED579EE",
+				"E1398F86-90D4-43B6-A1A8-1EC4CEE93D67"
+			],
+			"isa": "PBXGroup",
+			"name": "Common",
+			"path": "Common",
+			"sourceTree": "<group>"
+		},
+		"300D8578-B20C-4905-A7CF-D2E08E7C88C0": {
+			"fileRef": "7D2E0CBC-A5A5-4198-8A12-CB14D5E196F7",
+			"isa": "PBXBuildFile"
+		},
+		"3029D1C9-E00E-4FCD-B70F-90E1A92F124C": {
+			"fileRef": "0A744258-6FB7-4ECA-B926-9DC25C992807",
+			"isa": "PBXBuildFile"
+		},
+		"3119A672-9DFE-451F-BE32-7F5A28D436A3": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_call.h",
+			"sourceTree": "<group>"
+		},
+		"31A4AEC8-FA6D-479F-B0D2-8F0DBA4394A1": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pythread.h",
+			"sourceTree": "<group>"
+		},
+		"31E7B45A-5C63-44B9-A8E2-970D3A238AA9": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_bytesobject.h",
+			"sourceTree": "<group>"
+		},
+		"3209D97B-F349-4D1E-863C-D52A96B582DA": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pythread.h",
+			"sourceTree": "<group>"
+		},
+		"32662F47-8705-4302-B634-D65A37C68193": {
+			"children": [
+				"7ACE9D34-5C82-4D86-85DE-1AA01E1EDF22"
+			],
+			"isa": "PBXGroup",
+			"name": "pybind11",
+			"path": "pybind11",
+			"sourceTree": "<group>"
+		},
+		"32AF57F4-8C97-4EC4-AFEA-415C421F8C03": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_bytes_methods.h",
+			"sourceTree": "<group>"
+		},
+		"339B146C-0FD8-4110-9574-089152A33EFD": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxMediaPipeRecorder.cpp",
+			"sourceTree": "<group>"
+		},
+		"34371065-41A2-40A2-950C-B763D83B4AE7": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2RopeJoint.h",
+			"sourceTree": "<group>"
+		},
+		"345DF61D-F6FB-4EC6-AFD9-018EB8E24DB7": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2ParticleSystem.cpp",
+			"sourceTree": "<group>"
+		},
+		"346A89AE-2B96-4807-8093-F75CE71A9E4C": {
+			"fileRef": "402ACCC1-76EE-4C35-A1FC-7B1AD56C2A0D",
+			"isa": "PBXBuildFile"
+		},
+		"348427EA-DE69-4751-9473-C2AEEAB0A915": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "objimpl.h",
+			"sourceTree": "<group>"
+		},
+		"348BE284-D4DE-40E0-B68F-F7B63241F90A": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "buffer_info.h",
+			"sourceTree": "<group>"
+		},
+		"34D6DA38-57E3-4A57-9EBB-2591DAE8B6FC": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2TimeOfImpact.h",
+			"sourceTree": "<group>"
+		},
+		"3567E5D2-6FBA-408E-80B8-1ED043BC55A5": {
+			"children": [
+				"1017925C-1233-4DBD-BC90-343606319EEC"
+			],
+			"isa": "PBXGroup",
+			"name": "Enhancements",
+			"path": "Enhancements",
+			"sourceTree": "<group>"
+		},
+		"363DB394-F57B-4605-86AF-D697886B5372": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_condvar.h",
+			"sourceTree": "<group>"
+		},
+		"36730877-B0D0-423B-92A5-9B555E218DA6": {
+			"fileRef": "8B20A76E-01F4-449C-A402-A71B7FAE61C4",
+			"isa": "PBXBuildFile"
+		},
+		"369C9324-84BC-4343-8885-B8112CDA14D5": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_pystate.h",
+			"sourceTree": "<group>"
+		},
+		"36A061AB-6364-4E15-BA7A-7E87416543FA": {
+			"children": [
+				"7175B176-E646-4809-9431-55E11718D456",
+				"A816C2FD-64CD-4FBB-BBE6-5A9DE51335F4",
+				"126553B0-BE16-4678-AD47-F82869043AD4",
+				"6F4F5A2C-832D-4DDB-8749-80B82543934F"
+			],
+			"isa": "PBXGroup",
+			"name": "ConvexDecomposition",
+			"path": "ConvexDecomposition",
+			"sourceTree": "<group>"
+		},
+		"36B5663A-C1C5-4EB2-B825-D14672193A36": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_pathconfig.h",
+			"sourceTree": "<group>"
+		},
+		"37477535-95DA-4F18-9B63-0C776CBA8B00": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "UdpSocket.cpp",
+			"sourceTree": "<group>"
+		},
+		"37B68080-2E03-44BA-BC65-ED15B91DA2DD": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "tracemalloc.h",
+			"sourceTree": "<group>"
+		},
+		"37E1631F-C422-4A1B-BF3F-185AA2EFCA87": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "listobject.h",
+			"sourceTree": "<group>"
+		},
+		"37E843D1-474F-4472-9A25-25D2F8C56015": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxMediaPipePoseTracker.h",
+			"sourceTree": "<group>"
+		},
+		"3803BEBB-A32B-4C1A-8ADA-518224775EA1": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_symtable.h",
+			"sourceTree": "<group>"
+		},
+		"390D7F11-0C16-4490-A027-21B4E55C2496": {
+			"fileRef": "C68E3C6C-C8C2-4A3B-B98C-3DFEB1142798",
+			"isa": "PBXBuildFile"
+		},
+		"399288CB-DF2B-40BD-B520-2130B30B427E": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxMediaPipePose.h",
+			"sourceTree": "<group>"
+		},
+		"39D39FDB-DB4C-4513-AF20-F2A319981E54": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2Math.h",
+			"sourceTree": "<group>"
+		},
+		"39EC944A-3926-4B77-9C13-E5EBEB07BA09": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_global_strings.h",
+			"sourceTree": "<group>"
+		},
+		"3ABEDC3A-678A-4F45-86B6-080AF4FBB604": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2Rope.cpp",
+			"sourceTree": "<group>"
+		},
+		"3ACDFE31-5F51-4C0B-B839-33B69BE69433": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "init.h",
+			"sourceTree": "<group>"
+		},
+		"3B04D5E8-B0B0-4E34-A2E3-9E809F917BF6": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2Body.h",
+			"sourceTree": "<group>"
+		},
+		"3B589093-3273-480D-A07A-0373CF58B0AC": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_pyhash.h",
+			"sourceTree": "<group>"
+		},
+		"3B8C5A22-0643-41B6-A80F-039D3A1D3076": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2Contact.h",
+			"sourceTree": "<group>"
+		},
+		"3C8BF912-CE3C-45CA-8AA9-71938A5338D2": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pydebug.h",
+			"sourceTree": "<group>"
+		},
+		"3D0E4841-1A44-410E-B137-8331A2DF9081": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "cellobject.h",
+			"sourceTree": "<group>"
+		},
+		"3D223313-377C-4157-BAC6-8C3019B2D4EF": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "longobject.h",
+			"sourceTree": "<group>"
+		},
+		"3D279BB6-BF58-49B4-AFB9-EABD6FC481D9": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pyframe.h",
+			"sourceTree": "<group>"
+		},
+		"3E00A266-E0E9-4E83-8341-14A66761FA98": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxBox2dRect.cpp",
+			"sourceTree": "<group>"
+		},
+		"3F4CCDB5-85EF-473C-AF03-AB3586ED3652": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "OscTypes.cpp",
+			"sourceTree": "<group>"
+		},
+		"3F7EEB52-922C-4DCB-B14C-55E02D2D85B6": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pyport.h",
+			"sourceTree": "<group>"
+		},
+		"3F9AABD3-B9AA-44D7-9FE3-8234B9BD0A20": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2CircleContact.cpp",
+			"sourceTree": "<group>"
+		},
+		"3FC25C16-0592-46A5-9584-90E15D4FA4E9": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "tupleobject.h",
+			"sourceTree": "<group>"
+		},
+		"3FD246C8-2962-49AD-8CD1-69BB3CB542CC": {
+			"children": [
+				"16ECA9AF-0C28-4F87-B4FC-33C18D75EBA0",
+				"77C03D13-D86C-490E-9C4D-9DFF02DEE14E",
+				"2FD3DA8F-6375-487D-9C96-DC94C72211C1",
+				"AC99F9A3-CA09-49EC-B22C-F4B2E5642327",
+				"447E4874-2B41-40E3-8570-987D128B5016",
+				"FB547D33-4C65-408F-889B-9CBCDF804E24"
+			],
+			"isa": "PBXGroup",
+			"name": "Box2D",
+			"path": "Box2D",
+			"sourceTree": "<group>"
+		},
+		"402ACCC1-76EE-4C35-A1FC-7B1AD56C2A0D": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2Draw.cpp",
+			"sourceTree": "<group>"
+		},
+		"40819007-F825-4681-904F-53B5C168EAF9": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "PacketListener.h",
+			"sourceTree": "<group>"
+		},
+		"40EC0B16-2631-4BA3-8434-E3EAE5B5CDBB": {
+			"fileRef": "F1B2E443-1C8D-45F2-B96D-C93921584CA3",
+			"isa": "PBXBuildFile"
+		},
+		"40F03EED-C7E2-44A0-AC9B-E1B47DA28AC0": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxBox2dBaseShape.cpp",
+			"sourceTree": "<group>"
+		},
+		"41989BEB-5C2D-4763-8ED3-A8A9A8FA8E92": {
+			"fileRef": "1B471E6D-E432-416D-A8EB-83CE3725204A",
+			"isa": "PBXBuildFile"
+		},
+		"42DE564A-767B-4200-A69B-25BFA3C0CFA8": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "genobject.h",
+			"sourceTree": "<group>"
+		},
+		"43035283-3A4D-4B50-8FFE-241B0CB82277": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "class.h",
+			"sourceTree": "<group>"
+		},
+		"439A74FD-750B-44D3-8965-DE07C4970C40": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_opcode.h",
+			"sourceTree": "<group>"
+		},
+		"43DB91DD-43DC-4666-B756-6C4BC360CD7F": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "modsupport.h",
+			"sourceTree": "<group>"
+		},
+		"4426566E-91F7-4CED-87B9-33BD6A738D2B": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pystrcmp.h",
+			"sourceTree": "<group>"
+		},
+		"447E4874-2B41-40E3-8570-987D128B5016": {
+			"children": [
+				"EE70CB97-D153-4267-94A3-CA054581EAC9",
+				"4EA9EC11-7384-4063-8302-3BAE883D7154",
+				"029E5F10-3270-403C-A4AE-493B7E09EF46",
+				"4BC4683C-231C-405B-8F96-97E5A658EE3E",
+				"C68E3C6C-C8C2-4A3B-B98C-3DFEB1142798",
+				"FF2E19AA-B160-4CA4-B253-39883029254B",
+				"345DF61D-F6FB-4EC6-AFD9-018EB8E24DB7",
+				"1D26EE9C-F87A-4A9D-82F1-F9303FDC94E0",
+				"076E4FF5-A26F-4E79-A0FD-91EC7E75D217",
+				"DAA1B9C6-8338-430D-B4A6-E8B138462156",
+				"2F547132-5F68-45ED-8BC0-1F49C283BA4E"
+			],
+			"isa": "PBXGroup",
+			"name": "Particle",
+			"path": "Particle",
+			"sourceTree": "<group>"
+		},
+		"449533D4-AA24-4801-B1A0-AE8988D5D62A": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pyfpe.h",
+			"sourceTree": "<group>"
+		},
+		"44EE9716-9E2E-498F-AD6B-AFE76A4E84AB": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "OscPrintReceivedElements.h",
+			"sourceTree": "<group>"
+		},
+		"44F2B504-5363-48B4-89F9-463C818B84D4": {
+			"children": [
+				"CB4684F3-B00B-4F17-B1BC-E374CA90930A",
+				"8ABFA4A0-5533-4370-89E0-07CC264C395A",
+				"2B4076C7-389C-4D7D-A2D8-B881D0976A60",
+				"59A79990-563D-45E6-89E9-BF7D61768C44",
+				"A6255655-D138-48B2-98F5-E43A57E1479C",
+				"122138C5-9C4D-49B3-A246-E24F1F672D9B",
+				"653A90AF-A0D8-4BC4-8B8D-3C7F0C48FC93",
+				"86AF1B23-0D19-49B9-AAE5-FA32EF12B3C7",
+				"F166DBE2-E065-4E4C-ACA1-39D32081EA1E",
+				"851F57C6-CF37-4D94-BD0E-3E50E22FC5AB",
+				"8386135A-311D-4B1A-AC76-744C15701F91",
+				"21227827-652E-47BB-957A-967EEAF1FB02"
+			],
+			"isa": "PBXGroup",
+			"name": "src",
+			"path": "src",
+			"sourceTree": "<group>"
+		},
+		"44F94FB0-6691-416B-A0A3-1BFB4267A7DA": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "fileutils.h",
+			"sourceTree": "<group>"
+		},
+		"4555FAFE-2457-4DBA-9CFE-7D311AB9E2C9": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_exceptions.h",
+			"sourceTree": "<group>"
+		},
+		"4572E6F4-EBFB-40EF-A60C-DF23556141A4": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2GearJoint.h",
+			"sourceTree": "<group>"
+		},
+		"46539952-D107-4C3E-8337-A94BAA32CE8F": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "codecs.h",
+			"sourceTree": "<group>"
+		},
+		"4654D8E7-9B99-463C-B6EA-8C794B1FBFF8": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "warnings.h",
+			"sourceTree": "<group>"
+		},
+		"468D9711-AE50-4609-BF79-7C63DE3F6C36": {
+			"fileRef": "7175B176-E646-4809-9431-55E11718D456",
+			"isa": "PBXBuildFile"
+		},
+		"4834C682-852C-4EF2-A14E-2F69358182EF": {
+			"children": [
+				"9235E023-58DF-41B0-92E6-BA7C419F6B4E"
+			],
+			"isa": "PBXGroup",
+			"name": "lib",
+			"path": "lib",
+			"sourceTree": "<group>"
+		},
+		"486CF74C-7708-4243-B248-786444342E33": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_accu.h",
+			"sourceTree": "<group>"
+		},
+		"48FD80EE-94AF-46DF-8987-90AA05A94D5E": {
+			"fileRef": "AE5F17BD-429B-451D-B9EE-5A72C62470B9",
+			"isa": "PBXBuildFile"
+		},
+		"490E0735-C2C3-4C28-AE62-73B03913171F": {
+			"fileRef": "74AAD8D3-90D6-4069-9D68-BEC8B8E99E9C",
+			"isa": "PBXBuildFile"
+		},
+		"4AE0EB99-ADBD-4A8C-BEC5-C1BB1119879E": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2Draw.h",
+			"sourceTree": "<group>"
+		},
+		"4B575616-075F-4B9A-845E-89EC15AB6570": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "context.h",
+			"sourceTree": "<group>"
+		},
+		"4BC4683C-231C-405B-8F96-97E5A658EE3E": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2ParticleAssembly.h",
+			"sourceTree": "<group>"
+		},
+		"4C4B6463-1021-4007-B297-D0C738FA906A": {
+			"fileRef": "75596C89-0F07-4A78-A98D-59CB090A454F",
+			"isa": "PBXBuildFile"
+		},
+		"4CCD4DBA-E094-49A2-B518-F2A136A13E8F": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pystrtod.h",
+			"sourceTree": "<group>"
+		},
+		"4D595473-45BC-41AF-9004-9BEEA33BABFD": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2WeldJoint.cpp",
+			"sourceTree": "<group>"
+		},
+		"4DDDA3F5-D8B2-4695-95BB-B75DDB5769DC": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2BroadPhase.h",
+			"sourceTree": "<group>"
+		},
+		"4E08EC93-8DAC-4CE9-A62F-E28D4EE5E167": {
+			"fileRef": "A84DB0B3-EE8A-45EA-B2B0-8AEBDB5C97C6",
+			"isa": "PBXBuildFile"
+		},
+		"4E1D1B30-C31F-419D-A790-A8F086C58CC5": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_tuple.h",
+			"sourceTree": "<group>"
+		},
+		"4E6C0E6E-20E1-488B-94A6-419D528FA41B": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2Timer.h",
+			"sourceTree": "<group>"
+		},
+		"4EA9EC11-7384-4063-8302-3BAE883D7154": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2Particle.h",
+			"sourceTree": "<group>"
+		},
+		"4EEA95FF-5EE5-4FEB-B8D4-04135EF51E9D": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "functional.h",
+			"sourceTree": "<group>"
+		},
+		"4F039AF9-E24B-4B8B-BFB8-9884A23E03B0": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2WorldCallbacks.h",
+			"sourceTree": "<group>"
+		},
+		"4F953D6D-212E-4A6F-83BF-C9E63AD49455": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "complexobject.h",
+			"sourceTree": "<group>"
+		},
+		"4FE97197-68E0-442E-81DD-AA693085111F": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "compile.h",
+			"sourceTree": "<group>"
+		},
+		"51CE698B-BD61-4F51-A3A2-6017B118F3BC": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "OscPacketListener.h",
+			"sourceTree": "<group>"
+		},
+		"52301691-E368-4198-8E80-D3EB5FA06B8C": {
+			"children": [
+				"B553731C-1555-4526-8428-16D5B6F83C05",
+				"06BA596A-B8F7-4B25-8A62-A292F5C756AE",
+				"DCE08E93-3774-4FB8-AEBA-16BC3110B62E",
+				"81E049EB-8F43-44B2-A42D-B73D35964197",
+				"EBAF797F-0BEC-41E3-82E3-8A60CB081FB0",
+				"4572E6F4-EBFB-40EF-A60C-DF23556141A4",
+				"F2F8F709-EE8E-4FB9-9963-52378E540619",
+				"61CA32EC-FB06-4621-915E-D335C9134FEF",
+				"6E08FB01-4D7B-4687-82B6-5507DB52293C",
+				"9CA1A4FF-1D0B-4F45-B2CF-2666EE5F5A94",
+				"DFE16CBB-ECB0-4C27-9000-365947EB75B1",
+				"53375E04-CF2A-4D77-B8C3-F0A47BF8E85B",
+				"646E8395-6C8B-4D44-BB32-1BAD3C73C8BA",
+				"F707F4F7-F868-449B-AB32-003F444361C3",
+				"7D2E0CBC-A5A5-4198-8A12-CB14D5E196F7",
+				"1B90167F-B3AC-4C92-9C46-D6B0B5C03933",
+				"6B48B668-866C-4F38-B5E3-451681F2C194",
+				"993773CB-6AD1-4073-8935-D9B52BB82C90",
+				"75A14870-3E15-4AAA-AD8E-F0BDF5F0A8E0",
+				"34371065-41A2-40A2-950C-B763D83B4AE7",
+				"4D595473-45BC-41AF-9004-9BEEA33BABFD",
+				"60631232-1667-4BB7-9DF5-76A3C9EB3FD9",
+				"A23F19F9-0063-4776-B64F-171D555C1E0B",
+				"D16F4627-3939-4957-8E7F-12E546283DC9"
+			],
+			"isa": "PBXGroup",
+			"name": "Joints",
+			"path": "Joints",
+			"sourceTree": "<group>"
+		},
+		"52394C58-B1AD-4B16-9C79-297C7E1E98E2": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2WorldCallbacks.cpp",
+			"sourceTree": "<group>"
+		},
+		"52E2DDAC-13A2-44B3-824F-02A41EBC1426": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "classobject.h",
+			"sourceTree": "<group>"
+		},
+		"532947CA-9F10-4070-AC12-585F503A07E6": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "common.h",
+			"sourceTree": "<group>"
+		},
+		"53375E04-CF2A-4D77-B8C3-F0A47BF8E85B": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2MouseJoint.h",
+			"sourceTree": "<group>"
+		},
+		"545CDF3A-FD6A-4A81-A476-CCCE91160E70": {
+			"fileRef": "75A14870-3E15-4AAA-AD8E-F0BDF5F0A8E0",
+			"isa": "PBXBuildFile"
+		},
+		"55004FA7-09A9-40E3-80B6-0069D76FE504": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_fileutils.h",
+			"sourceTree": "<group>"
+		},
+		"5554364B-840F-47D7-ACB2-8B0C36E8B5E4": {
+			"fileRef": "B744AEDC-FF9E-4B90-BA1A-EEF71A2F0202",
+			"isa": "PBXBuildFile"
+		},
+		"55F251D2-D13B-49F2-A0D6-D9CA3CCA7F04": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2PolygonContact.h",
+			"sourceTree": "<group>"
+		},
+		"565BA9DC-0BD7-4845-9170-65D0DD39D3BD": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxBox2dUtils.h",
+			"sourceTree": "<group>"
+		},
+		"572C2B19-0719-49D0-86D2-16AE24E5FCF1": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxMediaPipeHand.cpp",
+			"sourceTree": "<group>"
+		},
+		"575CA771-F87B-4DE3-AFB0-82C31D00E6AE": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_compile.h",
+			"sourceTree": "<group>"
+		},
+		"58425FA1-CF02-45EF-954B-0152EF60BA4B": {
+			"fileRef": "C93135D2-C802-486C-AECA-650F8657ADD8",
+			"isa": "PBXBuildFile"
+		},
+		"588CB362-D12D-497B-9278-5045DAF6E0E3": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_ceval.h",
+			"sourceTree": "<group>"
+		},
+		"58CBA08B-E9DA-45ED-AD1E-7DD398E363E2": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_ast_state.h",
+			"sourceTree": "<group>"
+		},
+		"59A79990-563D-45E6-89E9-BF7D61768C44": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxOscBundle.h",
+			"sourceTree": "<group>"
+		},
+		"59DB6D85-A916-4D07-8C44-59DBD1A105B9": {
+			"children": [
+				"D7FECC51-A38B-4CAA-98A4-15E9A6691601",
+				"37477535-95DA-4F18-9B63-0C776CBA8B00"
+			],
+			"isa": "PBXGroup",
+			"name": "posix",
+			"path": "posix",
+			"sourceTree": "<group>"
+		},
+		"5B0C10D1-0955-46A4-A113-39D0C5890FA8": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "datetime.h",
+			"sourceTree": "<group>"
+		},
+		"5B273CDF-774E-484E-8A11-F2F3A1151380": {
+			"fileRef": "B605BD6E-0F43-478E-9465-3AD5D95C8068",
+			"isa": "PBXBuildFile"
+		},
+		"5B2DCCD3-15BF-4D1E-B108-D80925060A29": {
+			"children": [
+				"EEB515DC-B6BB-46B1-82F0-733575399FBB",
+				"209E520F-3AFE-4D0E-A9FB-C456179BD192"
+			],
+			"isa": "PBXGroup",
+			"name": "ofxMediaPipePython",
+			"path": "ofxMediaPipePython",
+			"sourceTree": "<group>"
+		},
+		"5B8EA9BB-6D68-442B-9FD8-5FEDB6D587D6": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_namespace.h",
+			"sourceTree": "<group>"
+		},
+		"5BB4D345-511C-4AA5-8447-FD3530EE6A32": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "complex.h",
+			"sourceTree": "<group>"
+		},
+		"5C3A82A3-1766-4AD8-A9D6-7C0BED9C3315": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "compile.h",
+			"sourceTree": "<group>"
+		},
+		"5C552B90-CA03-43B9-AB32-7C8D2EE7547F": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "sysmodule.h",
+			"sourceTree": "<group>"
+		},
+		"5C89CFF4-B2D2-428D-BB8D-52551BC78BAB": {
+			"children": [
+				"C1BA0834-D3B8-45B1-A899-4E9E9BF6CAC1",
+				"14193332-C7A6-4129-82CB-9E5AB9EB9BCE",
+				"40F03EED-C7E2-44A0-AC9B-E1B47DA28AC0",
+				"AAC5BFB2-A02A-423A-9EE7-9E87725E6FF4",
+				"9FAEB637-6B7C-43DF-AD29-6CAD77F2F790",
+				"817CB254-40FE-4632-A1B9-BB37B2DCF13D",
+				"07F12E30-85AA-4BA5-AF79-42E93BCAC112",
+				"0A744258-6FB7-4ECA-B926-9DC25C992807",
+				"8336CA69-C2E0-4367-BFDE-4E8D5964059E",
+				"DB1F050E-AA52-4F63-880B-04B8EDCBB351",
+				"13115F74-FF44-40CA-A12D-18B28D549BE9",
+				"C1D98785-AA0F-4595-95E4-DF331C75C2CF",
+				"65044516-479E-40B4-894E-333CADE69D22",
+				"DE4101E5-AF70-4851-8296-F733B1E0F074",
+				"82143EED-183E-417C-91D7-0AF672F1954A",
+				"A6F61BD7-CF27-4A45-9729-4BB984174CCD",
+				"FAA47716-9585-48B9-B049-23510D65ED2D",
+				"DE0B0441-28C4-4C00-93F0-A0CB0DCA0C14",
+				"AE2A4BD5-B193-4321-83CF-B978EAD54B22",
+				"3E00A266-E0E9-4E83-8341-14A66761FA98",
+				"C438CAD7-661A-4B0B-AE79-45E28F6E5236",
+				"72230638-9959-40D9-A17D-729772BC7395",
+				"1135E2F5-F54A-4E24-A657-1B41CFCDACE5",
+				"DFC3A2FA-8343-4737-9820-8362852C02ED",
+				"565BA9DC-0BD7-4845-9170-65D0DD39D3BD"
+			],
+			"isa": "PBXGroup",
+			"name": "src",
+			"path": "src",
+			"sourceTree": "<group>"
+		},
+		"5CA18C0F-0C87-4235-9DD9-0DC213C6B227": {
+			"fileRef": "2F21AA73-44F7-41AE-A77E-30E4BDBC0212",
+			"isa": "PBXBuildFile"
+		},
+		"5CC5ABF1-4544-446C-B86A-648DC84BCF56": {
+			"fileRef": "94050888-B920-45D3-86E1-3DFC84211A67",
+			"isa": "PBXBuildFile"
+		},
+		"5D1848E4-8C0F-471D-A0B6-43E255747E4B": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2PolygonContact.cpp",
+			"sourceTree": "<group>"
+		},
+		"5EA22A70-3505-40BF-9070-C68827F6A661": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2EdgeAndCircleContact.h",
+			"sourceTree": "<group>"
+		},
+		"5F42DFC6-BFF3-49E7-B6C9-BBF9738DBECD": {
+			"fileRef": "C82CC4C2-5A3E-484D-AD65-2708D77DAC3F",
+			"isa": "PBXBuildFile"
+		},
+		"605E6E1A-A7B6-47A1-88E1-CACCFEA28465": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2EdgeAndPolygonContact.h",
+			"sourceTree": "<group>"
+		},
+		"60631232-1667-4BB7-9DF5-76A3C9EB3FD9": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2WeldJoint.h",
+			"sourceTree": "<group>"
+		},
+		"6084E340-BD75-4E56-B64C-071682243AD3": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "abstract.h",
+			"sourceTree": "<group>"
+		},
+		"611D643E-E731-4DE7-8D53-F4DCC0DA43F3": {
+			"children": [
+				"43035283-3A4D-4B50-8FFE-241B0CB82277",
+				"DEEB25BC-CF5F-4D28-9788-71A65377D493",
+				"CA74CB6D-C3F8-4B51-BDE2-A6C7257801B5",
+				"3ACDFE31-5F51-4C0B-B839-33B69BE69433",
+				"885FDEE6-A984-4D13-9D47-D2A153935AD2",
+				"ABC02AFE-CDC8-439F-9A67-EA2C9FC1707A",
+				"7E91D354-5F96-47C4-9B7C-7028F9666EBD"
+			],
+			"isa": "PBXGroup",
+			"name": "detail",
+			"path": "detail",
+			"sourceTree": "<group>"
+		},
+		"619193D1-66C8-4191-B5D9-23699B152E3D": {
+			"children": [
+				"ACD5B329-1000-4271-A555-559478CF0BCD",
+				"348BE284-D4DE-40E0-B68F-F7B63241F90A",
+				"795E366F-5594-4E6B-B885-EB53E84AA2F8",
+				"AA4BB4D2-5A7A-4839-B910-44D191079086",
+				"E43B7098-2EFD-41BB-8CFD-60EB0C1458D1",
+				"5BB4D345-511C-4AA5-8447-FD3530EE6A32",
+				"611D643E-E731-4DE7-8D53-F4DCC0DA43F3",
+				"FC16AC17-5B78-42FF-A83B-B794EB6892BA",
+				"28104569-BC6E-4701-985F-080B3448D7DD",
+				"96EBD530-8B2B-4B4F-A0E9-7DC82BA39C66",
+				"ACCC3EE0-1AC6-4D5D-B228-474A74ACDE63",
+				"4EEA95FF-5EE5-4FEB-B8D4-04135EF51E9D",
+				"F66943C2-251D-43E4-9B08-DFF2C7E63AF3",
+				"CFF0BE5D-54B0-4B8D-A777-4F7AAD514201",
+				"A10CAAE1-5310-49A0-8A81-572226AFDFAA",
+				"6F56FFCC-994C-4131-A9A0-13403EF23DA7",
+				"242D19C2-AE50-4083-99E0-62048F99D9AA",
+				"C5B6653F-B440-4343-92A8-2C102385026E",
+				"C83F08BC-0036-4977-BCEB-CDAB1F52F3C5",
+				"1524C6B2-71FC-4470-9D26-46B93C01258B",
+				"BEDEC51E-4919-4493-B506-C96EB7C0A093",
+				"230C61E5-B7AA-4A11-9B75-63AB8A2C833E",
+				"8ADBA264-D9BC-4EBA-A1B4-289724893FB5"
+			],
+			"isa": "PBXGroup",
+			"name": "pybind11",
+			"path": "pybind11",
+			"sourceTree": "<group>"
+		},
+		"61CA32EC-FB06-4621-915E-D335C9134FEF": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2Joint.h",
+			"sourceTree": "<group>"
+		},
+		"625F4E09-2503-4FC0-8332-9FA1FB498204": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pytime.h",
+			"sourceTree": "<group>"
+		},
+		"62B6471B-58EF-4DA9-A078-B2A63D3ACC02": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "picklebufobject.h",
+			"sourceTree": "<group>"
+		},
+		"62D27ECF-C740-4A7E-BC15-FA6DDF054B4A": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_gil.h",
+			"sourceTree": "<group>"
+		},
+		"6432CF0B-6449-4449-8FCE-2488831DF59F": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_abstract.h",
+			"sourceTree": "<group>"
+		},
+		"646E8395-6C8B-4D44-BB32-1BAD3C73C8BA": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2PrismaticJoint.cpp",
+			"sourceTree": "<group>"
+		},
+		"64CF2EBF-F3F5-460C-95D9-3A70BD0053F7": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "dictobject.h",
+			"sourceTree": "<group>"
+		},
+		"65044516-479E-40B4-894E-333CADE69D22": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxBox2dJoint.h",
+			"sourceTree": "<group>"
+		},
+		"653A90AF-A0D8-4BC4-8B8D-3C7F0C48FC93": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxOscParameterSync.cpp",
+			"sourceTree": "<group>"
+		},
+		"654167CA-7157-4887-9EEF-A83EE138BA71": {
+			"fileRef": "4D595473-45BC-41AF-9004-9BEEA33BABFD",
+			"isa": "PBXBuildFile"
+		},
+		"65EF45DD-2B39-4A95-AF46-22854A733412": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "OscReceivedElements.cpp",
+			"sourceTree": "<group>"
+		},
+		"6601C798-71BF-42BB-8699-DA82A8DEDDB7": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxMediaPipeOscReceiver.cpp",
+			"sourceTree": "<group>"
+		},
+		"68BEE4DB-E330-4281-BAE1-7E2406408939": {
+			"fileRef": "F0D25472-9309-416D-942A-2AF0CAAA848F",
+			"isa": "PBXBuildFile"
+		},
+		"68C20E20-5FB0-4414-BF99-3BAAD1D1B546": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "OscHostEndianness.h",
+			"sourceTree": "<group>"
+		},
+		"69ED9128-E5F6-4633-9513-2C61AA96132B": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "token.h",
+			"sourceTree": "<group>"
+		},
+		"69FF1F45-296A-4E02-A51B-D22F6E40C76B": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2ChainAndPolygonContact.h",
+			"sourceTree": "<group>"
+		},
+		"6AA9F559-05EF-4C55-A61E-66FB82FAA311": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "warnings.h",
+			"sourceTree": "<group>"
+		},
+		"6B4061B9-6AEF-4BF6-A41F-DCDE93C0038F": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "longobject.h",
+			"sourceTree": "<group>"
+		},
+		"6B48B668-866C-4F38-B5E3-451681F2C194": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2RevoluteJoint.cpp",
+			"sourceTree": "<group>"
+		},
+		"6BE12D32-517C-4DC9-8C13-468CCAAD81BB": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2BlockAllocator.cpp",
+			"sourceTree": "<group>"
+		},
+		"6C465B58-9418-4431-BA74-40195A9A7A6B": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "opcode.h",
+			"sourceTree": "<group>"
+		},
+		"6C9DFEEC-F8F0-4592-885E-47BCB02F02E0": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxMediaPipeOscSender.h",
+			"sourceTree": "<group>"
+		},
+		"6D581685-D475-48F4-890D-17E6FB45D4E3": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pylifecycle.h",
+			"sourceTree": "<group>"
+		},
+		"6D8376B2-DCB7-44B8-8FEC-36CEDFCA2F40": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "IpEndpointName.h",
+			"sourceTree": "<group>"
+		},
+		"6E08FB01-4D7B-4687-82B6-5507DB52293C": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2MotorJoint.cpp",
+			"sourceTree": "<group>"
+		},
+		"6EC5FF97-8C12-4969-B952-07D35FE7F1F4": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_sysmodule.h",
+			"sourceTree": "<group>"
+		},
+		"6EE5AB98-2C56-4FAC-B480-721DF1B82856": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_context.h",
+			"sourceTree": "<group>"
+		},
+		"6F4F5A2C-832D-4DDB-8749-80B82543934F": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2Triangle.h",
+			"sourceTree": "<group>"
+		},
+		"6F56FFCC-994C-4131-A9A0-13403EF23DA7": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "operators.h",
+			"sourceTree": "<group>"
+		},
+		"6FC585B8-A396-4EDF-97EA-786B5DB5D987": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pystate.h",
+			"sourceTree": "<group>"
+		},
+		"70660D7E-BDF8-4B06-8AF2-8154D1973152": {
+			"fileRef": "646E8395-6C8B-4D44-BB32-1BAD3C73C8BA",
+			"isa": "PBXBuildFile"
+		},
+		"7066DACF-C1B3-46C7-8512-449F06C762C4": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pymem.h",
+			"sourceTree": "<group>"
+		},
+		"71203792-488F-4675-A726-AA1C01419E1C": {
+			"fileRef": "B90BD48B-568E-4B6E-AA2E-34CDE7790440",
+			"isa": "PBXBuildFile"
+		},
+		"712A9E75-741B-427A-AC96-23EDDCF76F5A": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "memoryobject.h",
+			"sourceTree": "<group>"
+		},
+		"7175B176-E646-4809-9431-55E11718D456": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2Polygon.cpp",
+			"sourceTree": "<group>"
+		},
+		"71B8264A-5292-4FB4-BF5D-1CD381C9314C": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxMediaPipeTrackedObject.h",
+			"sourceTree": "<group>"
+		},
+		"71B84ED6-70A6-4732-B483-586A40D7FF0F": {
+			"fileRef": "EA5B4333-0F37-426F-90EE-223E410CA756",
+			"isa": "PBXBuildFile"
+		},
+		"72230638-9959-40D9-A17D-729772BC7395": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxBox2dRender.cpp",
+			"sourceTree": "<group>"
+		},
+		"722F22B2-74B9-4B6A-93A2-046FA75782A6": {
+			"fileRef": "B553731C-1555-4526-8428-16D5B6F83C05",
+			"isa": "PBXBuildFile"
+		},
+		"729FC169-F274-4FFF-9A54-078F31EC82F1": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2Settings.cpp",
+			"sourceTree": "<group>"
+		},
+		"73EAF446-F750-4012-96B0-5D1EFD250FF9": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_ucnhash.h",
+			"sourceTree": "<group>"
+		},
+		"7400ABF1-1698-4702-A2DD-D828C2A4328F": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycapsule.h",
+			"sourceTree": "<group>"
+		},
+		"740369C5-A2CB-4667-A82B-2601F2FFD1BE": {
+			"fileRef": "6E08FB01-4D7B-4687-82B6-5507DB52293C",
+			"isa": "PBXBuildFile"
+		},
+		"74208909-8E48-4A36-A0DC-D46508851B0E": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxMediaPipeRecorder.h",
+			"sourceTree": "<group>"
+		},
+		"74A33E4D-A7AD-4352-A103-3BC26BA2FA54": {
+			"fileRef": "8138523C-A7AB-4BF4-8B6B-C2FA12F7F9EB",
+			"isa": "PBXBuildFile"
+		},
+		"74AAD8D3-90D6-4069-9D68-BEC8B8E99E9C": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2PolygonShape.cpp",
+			"sourceTree": "<group>"
+		},
+		"74E71C34-1CA7-46C3-974B-4E482E2B88A0": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "longintrepr.h",
+			"sourceTree": "<group>"
+		},
+		"74F10373-76D6-4237-8C50-55F0D43CB3D9": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "tupleobject.h",
+			"sourceTree": "<group>"
+		},
+		"75596C89-0F07-4A78-A98D-59CB090A454F": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2CollideCircle.cpp",
+			"sourceTree": "<group>"
+		},
+		"7570CE77-F156-4125-90BE-42C0FF925BEB": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_pymem.h",
+			"sourceTree": "<group>"
+		},
+		"75A14870-3E15-4AAA-AD8E-F0BDF5F0A8E0": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2RopeJoint.cpp",
+			"sourceTree": "<group>"
+		},
+		"77B94C9B-8A5F-4926-83FC-90F803A1BB49": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "modsupport.h",
+			"sourceTree": "<group>"
+		},
+		"77C03D13-D86C-490E-9C4D-9DFF02DEE14E": {
+			"children": [
+				"F4420594-481A-4444-A633-37F7CDA4EC98",
+				"E892F5EC-340A-4041-A831-74CA84E378CD",
+				"4DDDA3F5-D8B2-4695-95BB-B75DDB5769DC",
+				"75596C89-0F07-4A78-A98D-59CB090A454F",
+				"B1E79CA3-B2D7-4093-8343-B63BDD6779CD",
+				"94050888-B920-45D3-86E1-3DFC84211A67",
+				"8B20A76E-01F4-449C-A402-A71B7FAE61C4",
+				"DD1EEDB5-6DDC-416A-BF1D-D20E2432BC80",
+				"91A30933-3347-400E-B3EB-B2AB92EFE35E",
+				"A80D6F34-F88B-4288-819F-4CF18FB58DBF",
+				"D7C46602-9C58-4655-A1F0-1BEB84A8BA29",
+				"17DBBA3B-2BE5-4C56-B0A0-2F6039E82A13",
+				"C7C6B0DA-CF60-402D-9392-61CCCEBAEB09",
+				"34D6DA38-57E3-4A57-9EBB-2591DAE8B6FC"
+			],
+			"isa": "PBXGroup",
+			"name": "Collision",
+			"path": "Collision",
+			"sourceTree": "<group>"
+		},
+		"77D82A03-B9D9-46C8-A446-8FCEE8F0F526": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "fileutils.h",
+			"sourceTree": "<group>"
+		},
+		"78B0D589-297B-478E-B71F-6021831243FC": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_atomic.h",
+			"sourceTree": "<group>"
+		},
+		"795E366F-5594-4E6B-B885-EB53E84AA2F8": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "cast.h",
+			"sourceTree": "<group>"
+		},
+		"79D2DC1B-3EE8-49F8-A688-A998CDE554D0": {
+			"fileRef": "D7FECC51-A38B-4CAA-98A4-15E9A6691601",
+			"isa": "PBXBuildFile"
+		},
+		"7A6B237E-230D-4A9B-8AAC-B7A202D47DC2": {
+			"children": [
+				"4834C682-852C-4EF2-A14E-2F69358182EF",
+				"813D3804-4B01-467F-B4A3-0CD77B15AD47"
+			],
+			"isa": "PBXGroup",
+			"name": "python",
+			"path": "python",
+			"sourceTree": "<group>"
+		},
+		"7ACE9D34-5C82-4D86-85DE-1AA01E1EDF22": {
+			"children": [
+				"619193D1-66C8-4191-B5D9-23699B152E3D"
+			],
+			"isa": "PBXGroup",
+			"name": "include",
+			"path": "include",
+			"sourceTree": "<group>"
+		},
+		"7B56B3D3-7EC9-4791-A705-D4D805AD61E7": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pymem.h",
+			"sourceTree": "<group>"
+		},
+		"7BEC50B3-336F-4506-BD7B-E9A47CDC6EAB": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "listobject.h",
+			"sourceTree": "<group>"
+		},
+		"7C3DE85C-4DA6-4CB5-AD30-C1E12F443A65": {
+			"fileRef": "345DF61D-F6FB-4EC6-AFD9-018EB8E24DB7",
+			"isa": "PBXBuildFile"
+		},
+		"7C76C590-E6A1-4699-97B1-8B20C3DEC8E0": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "exports.h",
+			"sourceTree": "<group>"
+		},
+		"7D2E0CBC-A5A5-4198-8A12-CB14D5E196F7": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2PulleyJoint.cpp",
+			"sourceTree": "<group>"
+		},
+		"7DB2336C-F997-42AB-B27F-DE0A434541BD": {
+			"fileRef": "EBAF797F-0BEC-41E3-82E3-8A60CB081FB0",
+			"isa": "PBXBuildFile"
+		},
+		"7DB70A87-6738-457B-A7C9-790FF6EB374B": {
+			"fileRef": "6601C798-71BF-42BB-8699-DA82A8DEDDB7",
+			"isa": "PBXBuildFile"
+		},
+		"7E91D354-5F96-47C4-9B7C-7028F9666EBD": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "typeid.h",
+			"sourceTree": "<group>"
+		},
+		"8089150F-E8C4-4BAC-83F0-22343C0AD431": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2World.h",
+			"sourceTree": "<group>"
+		},
+		"81077E04-0FD9-4A71-8511-126F29710A3D": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pyerrors.h",
+			"sourceTree": "<group>"
+		},
+		"8138523C-A7AB-4BF4-8B6B-C2FA12F7F9EB": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "OscPrintReceivedElements.cpp",
+			"sourceTree": "<group>"
+		},
+		"813D3804-4B01-467F-B4A3-0CD77B15AD47": {
+			"children": [
+				"06CFD73A-064B-49EB-BE4F-42C827C36CB6"
+			],
+			"isa": "PBXGroup",
+			"name": "include",
+			"path": "include",
+			"sourceTree": "<group>"
+		},
+		"817CB254-40FE-4632-A1B9-BB37B2DCF13D": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxBox2dCircle.h",
+			"sourceTree": "<group>"
+		},
+		"8197BD99-897E-447F-AAA6-9FEA8EA9C7C1": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxMediaPipePlayback.h",
+			"sourceTree": "<group>"
+		},
+		"81E049EB-8F43-44B2-A42D-B73D35964197": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2FrictionJoint.h",
+			"sourceTree": "<group>"
+		},
+		"81F700D5-6712-4E33-856C-BC568247CF86": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "genericaliasobject.h",
+			"sourceTree": "<group>"
+		},
+		"8210B872-A3CA-443C-B21A-23C67E2185C8": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "object.h",
+			"sourceTree": "<group>"
+		},
+		"82143EED-183E-417C-91D7-0AF672F1954A": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxBox2dParticleSystem.h",
+			"sourceTree": "<group>"
+		},
+		"8336CA69-C2E0-4367-BFDE-4E8D5964059E": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxBox2dConvexPoly.h",
+			"sourceTree": "<group>"
+		},
+		"836B794D-774D-4A19-9849-6B109D6FC96C": {
+			"fileRef": "52394C58-B1AD-4B16-9C79-297C7E1E98E2",
+			"isa": "PBXBuildFile"
+		},
+		"8386135A-311D-4B1A-AC76-744C15701F91": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxOscSender.cpp",
+			"sourceTree": "<group>"
+		},
+		"84F1360D-1D0B-46F4-92E2-A102F765076D": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_runtime_init.h",
+			"sourceTree": "<group>"
+		},
+		"851F57C6-CF37-4D94-BD0E-3E50E22FC5AB": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxOscReceiver.h",
+			"sourceTree": "<group>"
+		},
+		"865196B3-78C0-41DC-839D-BFF0961B8B11": {
+			"fileRef": "95E33730-1D13-4048-800C-E9E7005B4A89",
+			"isa": "PBXBuildFile"
+		},
+		"86AF1B23-0D19-49B9-AAE5-FA32EF12B3C7": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxOscParameterSync.h",
+			"sourceTree": "<group>"
+		},
+		"871A476F-4BF4-40A4-9B0B-7F16FA8D1A26": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2Body.cpp",
+			"sourceTree": "<group>"
+		},
+		"87358E3D-9FDE-4697-9268-888FC795E7FD": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "frameobject.h",
+			"sourceTree": "<group>"
+		},
+		"876F7D72-745B-492A-A049-3474A101AAE5": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "UdpSocket.h",
+			"sourceTree": "<group>"
+		},
+		"877ED17F-3D8C-483D-9EA0-F123C349073F": {
+			"fileRef": "9FAEB637-6B7C-43DF-AD29-6CAD77F2F790",
+			"isa": "PBXBuildFile"
+		},
+		"885FDEE6-A984-4D13-9D47-D2A153935AD2": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "internals.h",
+			"sourceTree": "<group>"
+		},
+		"88A8AF68-B4BE-439C-A88F-CB5BE195D66D": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "osdefs.h",
+			"sourceTree": "<group>"
+		},
+		"88F60B54-C207-45A6-9943-FEE0CF870CE8": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxMediaPipeFaceTracker.cpp",
+			"sourceTree": "<group>"
+		},
+		"89EFF095-E7C8-4DA8-ABE0-FAE7AC087FA2": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "MessageMappingOscPacketListener.h",
+			"sourceTree": "<group>"
+		},
+		"8A279A92-B978-462D-9EDA-6D4A224595B7": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pytypedefs.h",
+			"sourceTree": "<group>"
+		},
+		"8A46A8F4-CD27-41A4-9AF9-33F3DCF43D75": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "setobject.h",
+			"sourceTree": "<group>"
+		},
+		"8ABB8BB5-ECFC-4063-9726-0A395465674A": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "odictobject.h",
+			"sourceTree": "<group>"
+		},
+		"8ABFA4A0-5533-4370-89E0-07CC264C395A": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxOscArg.h",
+			"sourceTree": "<group>"
+		},
+		"8ADBA264-D9BC-4EBA-A1B4-289724893FB5": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "type_caster_pyobject_ptr.h",
+			"sourceTree": "<group>"
+		},
+		"8B20A76E-01F4-449C-A402-A71B7FAE61C4": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2Collision.cpp",
+			"sourceTree": "<group>"
+		},
+		"8B6F7CFA-50A2-440F-BCF1-52C8DD32A038": {
+			"fileRef": "3E00A266-E0E9-4E83-8341-14A66761FA98",
+			"isa": "PBXBuildFile"
+		},
+		"8DF0DCB4-B0AE-435C-97A6-7D0BE8F90FDB": {
+			"fileRef": "BEECB048-DE48-4A3D-A32A-61EF28C47BC9",
+			"isa": "PBXBuildFile"
+		},
+		"8E32819A-1410-4685-979B-AC8FA80B2118": {
+			"children": [
+				"2584BFCA-8E7A-41C4-B032-3BF8E6B3BF16",
+				"FC4602CD-3874-4D79-828A-0EA741D203DC"
+			],
+			"isa": "PBXGroup",
+			"name": "Triangle",
+			"path": "Triangle",
+			"sourceTree": "<group>"
+		},
+		"8E6F5C8A-82AB-4A65-8236-DD7186D4B467": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_hashtable.h",
+			"sourceTree": "<group>"
+		},
+		"8EBC54E7-C890-4CCE-BAC5-E80C07F39F08": {
+			"fileRef": "A6F61BD7-CF27-4A45-9729-4BB984174CCD",
+			"isa": "PBXBuildFile"
+		},
+		"8ED65BFD-CFF4-483C-9A0B-65A96A454C6F": {
+			"fileRef": "0201EDAF-66EC-4022-BEBF-CAE918807ABA",
+			"isa": "PBXBuildFile"
+		},
+		"8EE5BE0D-52EA-4933-B07A-EDD558A983E4": {
+			"fileRef": "5D1848E4-8C0F-471D-A0B6-43E255747E4B",
+			"isa": "PBXBuildFile"
+		},
+		"8F56C85A-EB4C-4A28-972D-055C87C310D2": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "import.h",
+			"sourceTree": "<group>"
+		},
+		"908CD678-51E5-4F2E-818D-9F8B035AEF85": {
+			"fileRef": "DFE16CBB-ECB0-4C27-9000-365947EB75B1",
+			"isa": "PBXBuildFile"
+		},
+		"90E59A1A-5D56-452B-99D3-53904404B55B": {
+			"fileRef": "C1BA0834-D3B8-45B1-A899-4E9E9BF6CAC1",
+			"isa": "PBXBuildFile"
+		},
+		"91489FBC-B07A-4876-A7A3-7628F232AC37": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "OscTypes.h",
+			"sourceTree": "<group>"
+		},
+		"916F7DFE-62BB-4DE9-A42B-BBDEC6FCDFEA": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "bytearrayobject.h",
+			"sourceTree": "<group>"
+		},
+		"91A30933-3347-400E-B3EB-B2AB92EFE35E": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2Distance.cpp",
+			"sourceTree": "<group>"
+		},
+		"91E8DB6E-5B6C-43FC-9FEE-5F63B8AD94DF": {
+			"fileRef": "2584BFCA-8E7A-41C4-B032-3BF8E6B3BF16",
+			"isa": "PBXBuildFile"
+		},
+		"9235E023-58DF-41B0-92E6-BA7C419F6B4E": {
+			"children": [
+				"CC2D5E74-9D98-4C41-9449-4790DE6625A7"
+			],
+			"isa": "PBXGroup",
+			"name": "osx",
+			"path": "osx",
+			"sourceTree": "<group>"
+		},
+		"92B91388-E252-4091-A289-F625C908368B": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2EdgeAndPolygonContact.cpp",
+			"sourceTree": "<group>"
+		},
+		"9399ED81-5352-4F4C-9645-46A2D0A09694": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_initconfig.h",
+			"sourceTree": "<group>"
+		},
+		"93B777FD-06C9-451F-AAB0-2C7EB9BB0181": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "jtypes.h",
+			"sourceTree": "<group>"
+		},
+		"93B7AF5C-5849-4CF8-A727-48F3EA4E416D": {
+			"fileRef": "CC2D5E74-9D98-4C41-9449-4790DE6625A7",
+			"isa": "PBXBuildFile",
+			"settings": {
+				"ATTRIBUTES": [
+					"CodeSignOnCopy"
+				]
+			}
+		},
+		"93D4BED4-3584-4CF5-A595-4B71BF82EBD2": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "intrcheck.h",
+			"sourceTree": "<group>"
+		},
+		"94050888-B920-45D3-86E1-3DFC84211A67": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2CollidePolygon.cpp",
+			"sourceTree": "<group>"
+		},
+		"9574BB1F-A5B1-4C8D-A791-3C6BE5F541DE": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "objimpl.h",
+			"sourceTree": "<group>"
+		},
+		"958EEC03-E50A-4C5D-A29C-5297DC363FE6": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_atomic_funcs.h",
+			"sourceTree": "<group>"
+		},
+		"95E33730-1D13-4048-800C-E9E7005B4A89": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2Math.cpp",
+			"sourceTree": "<group>"
+		},
+		"95FC37B2-075A-47CB-9CFF-432426DB1399": {
+			"children": [
+				"89EFF095-E7C8-4DA8-ABE0-FAE7AC087FA2",
+				"AF4D51D1-6137-4965-86FF-F6F953428978",
+				"68C20E20-5FB0-4414-BF99-3BAAD1D1B546",
+				"1B471E6D-E432-416D-A8EB-83CE3725204A",
+				"B1B53E4E-B4C8-4082-B484-465D5CAD30D9",
+				"51CE698B-BD61-4F51-A3A2-6017B118F3BC",
+				"8138523C-A7AB-4BF4-8B6B-C2FA12F7F9EB",
+				"44EE9716-9E2E-498F-AD6B-AFE76A4E84AB",
+				"65EF45DD-2B39-4A95-AF46-22854A733412",
+				"04D3DC81-CBD5-480A-9B21-FDD4F5D0E458",
+				"3F4CCDB5-85EF-473C-AF03-AB3586ED3652",
+				"91489FBC-B07A-4876-A7A3-7628F232AC37"
+			],
+			"isa": "PBXGroup",
+			"name": "osc",
+			"path": "osc",
+			"sourceTree": "<group>"
+		},
+		"963E117B-57C8-4AB0-959D-91510A78E526": {
+			"fileRef": "92B91388-E252-4091-A289-F625C908368B",
+			"isa": "PBXBuildFile"
+		},
+		"964B2456-ECAB-41CB-9628-8B30D2C3B9A4": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pyctype.h",
+			"sourceTree": "<group>"
+		},
+		"96EBD530-8B2B-4B4F-A0E9-7DC82BA39C66": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "embed.h",
+			"sourceTree": "<group>"
+		},
+		"974CDC71-AD93-432E-B79C-B13D2C5F15A1": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2TimeStep.h",
+			"sourceTree": "<group>"
+		},
+		"97F0C1FB-38B1-4DBA-916B-0478FAC4AE34": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxMediaPipeOscReceiver.h",
+			"sourceTree": "<group>"
+		},
+		"991389C0-D2B9-4579-BD9B-C39BE72C2AEE": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2GrowableStack.h",
+			"sourceTree": "<group>"
+		},
+		"993773CB-6AD1-4073-8935-D9B52BB82C90": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2RevoluteJoint.h",
+			"sourceTree": "<group>"
+		},
+		"99C73DC1-244B-4576-858B-C87E48091224": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2FreeList.cpp",
+			"sourceTree": "<group>"
+		},
+		"9A1263A1-CBA0-480D-B511-566356B8DF3C": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxMediaPipeHandTracker.h",
+			"sourceTree": "<group>"
+		},
+		"9B261210-2014-4082-AA48-9C2548DCCA36": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2EdgeShape.h",
+			"sourceTree": "<group>"
+		},
+		"9BDA111A-BB91-47C9-B62A-1A2BA671A681": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "unicodeobject.h",
+			"sourceTree": "<group>"
+		},
+		"9CA1A4FF-1D0B-4F45-B2CF-2666EE5F5A94": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2MotorJoint.h",
+			"sourceTree": "<group>"
+		},
+		"9DDE0AB5-78EB-4888-BDF4-144ED12F1AB0": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_unicodeobject.h",
+			"sourceTree": "<group>"
+		},
+		"9EF32AD4-DF5F-45CB-859C-1BBA3DFEFD91": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_asdl.h",
+			"sourceTree": "<group>"
+		},
+		"9FAEB637-6B7C-43DF-AD29-6CAD77F2F790": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxBox2dCircle.cpp",
+			"sourceTree": "<group>"
+		},
+		"A0588E8B-9323-44C0-8E63-EB68AAD7DAD5": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2EdgeShape.cpp",
+			"sourceTree": "<group>"
+		},
+		"A05C8622-EE3F-4AE1-B72A-3C17E05C326F": {
+			"fileRef": "DFC3A2FA-8343-4737-9820-8362852C02ED",
+			"isa": "PBXBuildFile"
+		},
+		"A0750C0E-DFB3-4C12-B2FF-75DF38CCA330": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "descrobject.h",
+			"sourceTree": "<group>"
+		},
+		"A077B3E8-9B43-46EB-871C-B18215FCEC86": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_pyarena.h",
+			"sourceTree": "<group>"
+		},
+		"A0C8A1F7-7CC3-4190-BA9C-6FBE58838CB4": {
+			"fileRef": "2B4076C7-389C-4D7D-A2D8-B881D0976A60",
+			"isa": "PBXBuildFile"
+		},
+		"A0E36B86-5BC4-4FBA-A511-A7A32F1918F0": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_function.h",
+			"sourceTree": "<group>"
+		},
+		"A10CAAE1-5310-49A0-8A81-572226AFDFAA": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "numpy.h",
+			"sourceTree": "<group>"
+		},
+		"A11C2A59-20B0-476B-832F-C0099BEFB450": {
+			"fileRef": "D08C60DF-B07C-473F-A39D-D5CA7F6AD727",
+			"isa": "PBXBuildFile"
+		},
+		"A19EF8B0-EF0F-4129-8FEF-B96717DCBAE1": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "abstract.h",
+			"sourceTree": "<group>"
+		},
+		"A1F9AA71-9EEC-4969-9108-6855DCCFD1CE": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_ast.h",
+			"sourceTree": "<group>"
+		},
+		"A227A481-DDFE-4B0A-B03B-72CA241A4CE1": {
+			"fileRef": "CC4DDBF9-49A0-4A41-A0D6-19ECAB90A98D",
+			"isa": "PBXBuildFile"
+		},
+		"A23F19F9-0063-4776-B64F-171D555C1E0B": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2WheelJoint.cpp",
+			"sourceTree": "<group>"
+		},
+		"A2760271-354E-4A96-BA81-4A4772D99E2F": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_typeobject.h",
+			"sourceTree": "<group>"
+		},
+		"A313C07C-A72E-4FD1-8851-E8279BD0999C": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxMediaPipeFace.cpp",
+			"sourceTree": "<group>"
+		},
+		"A320D6C6-73C1-4453-A32F-37E312025163": {
+			"fileRef": "C7C6B0DA-CF60-402D-9392-61CCCEBAEB09",
+			"isa": "PBXBuildFile"
+		},
+		"A34E2312-5C6C-4A81-8CA2-41221AB9EA4B": {
+			"fileRef": "E18BD1CB-E327-4830-9BD3-4D73EE6835E6",
+			"isa": "PBXBuildFile"
+		},
+		"A393841A-AE98-4924-ADF6-A9A6761E722A": {
+			"children": [
+				"05879218-015A-4554-B2A4-DC7A1B701861"
+			],
+			"isa": "PBXGroup",
+			"name": "libs",
+			"path": "libs",
+			"sourceTree": "<group>"
+		},
+		"A3D908B6-086C-4ACF-9B8B-E7FBEA44B4B4": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "descrobject.h",
+			"sourceTree": "<group>"
+		},
+		"A43B4836-B4D0-4206-9B43-08DA863D5BDE": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_emscripten_signal.h",
+			"sourceTree": "<group>"
+		},
+		"A539D77A-653A-47B0-90D2-B1CBDCEC047D": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2Stat.cpp",
+			"sourceTree": "<group>"
+		},
+		"A5E2626A-B54D-41EA-8784-D8092DB556E3": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxMediaPipeUtils.h",
+			"sourceTree": "<group>"
+		},
+		"A6255655-D138-48B2-98F5-E43A57E1479C": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxOscMessage.cpp",
+			"sourceTree": "<group>"
+		},
+		"A667D8F9-F520-4C6F-B14E-B644DB465E5C": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_runtime.h",
+			"sourceTree": "<group>"
+		},
+		"A6F61BD7-CF27-4A45-9729-4BB984174CCD": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxBox2dPolygon.cpp",
+			"sourceTree": "<group>"
+		},
+		"A80D6F34-F88B-4288-819F-4CF18FB58DBF": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2Distance.h",
+			"sourceTree": "<group>"
+		},
+		"A816C2FD-64CD-4FBB-BBE6-5A9DE51335F4": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2Polygon.h",
+			"sourceTree": "<group>"
+		},
+		"A82B19B4-5297-47BF-8B31-7FC73BAAD936": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "patchlevel.h",
+			"sourceTree": "<group>"
+		},
+		"A84071A8-3E02-416E-9870-BDA638DEB73E": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2Rope.h",
+			"sourceTree": "<group>"
+		},
+		"A84DB0B3-EE8A-45EA-B2B0-8AEBDB5C97C6": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2ChainAndPolygonContact.cpp",
+			"sourceTree": "<group>"
+		},
+		"A916F3CB-009E-43D6-AA64-3679C591B143": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2CircleShape.h",
+			"sourceTree": "<group>"
+		},
+		"A93A19B7-2ABC-488D-8147-7BE820045534": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pyexpat.h",
+			"sourceTree": "<group>"
+		},
+		"A9E7DF58-487D-4803-AAB8-2B2F2C59F9B6": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_global_objects.h",
+			"sourceTree": "<group>"
+		},
+		"AA4BB4D2-5A7A-4839-B910-44D191079086": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "chrono.h",
+			"sourceTree": "<group>"
+		},
+		"AA671965-976C-407E-BED3-2F6132074A5F": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2ContactManager.cpp",
+			"sourceTree": "<group>"
+		},
+		"AAC5BFB2-A02A-423A-9EE7-9E87725E6FF4": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxBox2dBaseShape.h",
+			"sourceTree": "<group>"
+		},
+		"AADE4978-2623-4BF2-A9BA-42292C92CCB9": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "boolobject.h",
+			"sourceTree": "<group>"
+		},
+		"ABB4038B-BAC5-4899-BD69-A6A958FBE09E": {
+			"fileRef": "EE70CB97-D153-4267-94A3-CA054581EAC9",
+			"isa": "PBXBuildFile"
+		},
+		"ABC02AFE-CDC8-439F-9A67-EA2C9FC1707A": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "type_caster_base.h",
+			"sourceTree": "<group>"
+		},
+		"ABFC52C1-C8E3-4DF7-BB2D-10548C27DD57": {
+			"fileRef": "B1E79CA3-B2D7-4093-8343-B63BDD6779CD",
+			"isa": "PBXBuildFile"
+		},
+		"AC3AF340-2367-4A4D-8D5E-9AC3E4BD00FB": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_genobject.h",
+			"sourceTree": "<group>"
+		},
+		"AC99F9A3-CA09-49EC-B22C-F4B2E5642327": {
+			"children": [
+				"1E989AF7-ACC7-47BF-9BCF-530F36900D41",
+				"52301691-E368-4198-8E80-D3EB5FA06B8C",
+				"871A476F-4BF4-40A4-9B0B-7F16FA8D1A26",
+				"3B04D5E8-B0B0-4E34-A2E3-9E809F917BF6",
+				"AA671965-976C-407E-BED3-2F6132074A5F",
+				"145B0D4C-4975-4D91-813B-B1F8D38E121B",
+				"F0D25472-9309-416D-942A-2AF0CAAA848F",
+				"BC461024-5B63-4DF6-94C5-BAF1DE2F51B3",
+				"BEECB048-DE48-4A3D-A32A-61EF28C47BC9",
+				"C01A50F8-1D55-4063-9DC2-1BA069A6E770",
+				"974CDC71-AD93-432E-B79C-B13D2C5F15A1",
+				"B90BD48B-568E-4B6E-AA2E-34CDE7790440",
+				"8089150F-E8C4-4BAC-83F0-22343C0AD431",
+				"52394C58-B1AD-4B16-9C79-297C7E1E98E2",
+				"4F039AF9-E24B-4B8B-BFB8-9884A23E03B0"
+			],
+			"isa": "PBXGroup",
+			"name": "Dynamics",
+			"path": "Dynamics",
+			"sourceTree": "<group>"
+		},
+		"ACCC3EE0-1AC6-4D5D-B228-474A74ACDE63": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "eval.h",
+			"sourceTree": "<group>"
+		},
+		"ACD5B329-1000-4271-A555-559478CF0BCD": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "attr.h",
+			"sourceTree": "<group>"
+		},
+		"ACFA1992-A8A5-430F-9988-20572DA25387": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_moduleobject.h",
+			"sourceTree": "<group>"
+		},
+		"AD1FAF02-F7EC-4A0E-B8DF-7CA4FED579EE": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2TrackedBlock.cpp",
+			"sourceTree": "<group>"
+		},
+		"AE2A4BD5-B193-4321-83CF-B978EAD54B22": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxBox2dPolygonUtils.h",
+			"sourceTree": "<group>"
+		},
+		"AE5F17BD-429B-451D-B9EE-5A72C62470B9": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2ChainAndCircleContact.cpp",
+			"sourceTree": "<group>"
+		},
+		"AE713D08-1F62-4101-910D-8CA51A2B83B5": {
+			"fileRef": "72230638-9959-40D9-A17D-729772BC7395",
+			"isa": "PBXBuildFile"
+		},
+		"AED13D06-F8C3-4759-A768-45B2F298DDFD": {
+			"fileRef": "F2F8F709-EE8E-4FB9-9963-52378E540619",
+			"isa": "PBXBuildFile"
+		},
+		"AF4D51D1-6137-4965-86FF-F6F953428978": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "OscException.h",
+			"sourceTree": "<group>"
+		},
+		"AFAFD0EC-F58E-4332-AFDF-7DDB99EC0B17": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_interpreteridobject.h",
+			"sourceTree": "<group>"
+		},
+		"AFE713AE-ABFE-4FC6-BA56-3825F4B182DD": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2ChainAndCircleContact.h",
+			"sourceTree": "<group>"
+		},
+		"B00E2E0E-6C74-4878-A911-0A4625FCD0B9": {
+			"children": [
+				"6432CF0B-6449-4449-8FCE-2488831DF59F",
+				"486CF74C-7708-4243-B248-786444342E33",
+				"9EF32AD4-DF5F-45CB-859C-1BBA3DFEFD91",
+				"A1F9AA71-9EEC-4969-9108-6855DCCFD1CE",
+				"58CBA08B-E9DA-45ED-AD1E-7DD398E363E2",
+				"78B0D589-297B-478E-B71F-6021831243FC",
+				"958EEC03-E50A-4C5D-A29C-5297DC363FE6",
+				"E21F17A9-94D5-42DF-930D-162D4ED27422",
+				"F8B0CD1D-1784-4979-A358-8AF3D31B2A74",
+				"32AF57F4-8C97-4EC4-AFEA-415C421F8C03",
+				"31E7B45A-5C63-44B9-A8E2-970D3A238AA9",
+				"3119A672-9DFE-451F-BE32-7F5A28D436A3",
+				"588CB362-D12D-497B-9278-5045DAF6E0E3",
+				"2FC9323E-3A13-4243-92C0-049A8E7334BA",
+				"575CA771-F87B-4DE3-AFB0-82C31D00E6AE",
+				"363DB394-F57B-4605-86AF-D697886B5372",
+				"6EE5AB98-2C56-4FAC-B480-721DF1B82856",
+				"CACB142D-D421-435D-892B-05C697A6A082",
+				"F0FDBFDC-A195-4337-B466-5F6BF223CC25",
+				"A43B4836-B4D0-4206-9B43-08DA863D5BDE",
+				"4555FAFE-2457-4DBA-9CFE-7D311AB9E2C9",
+				"55004FA7-09A9-40E3-80B6-0069D76FE504",
+				"2995C99E-DF53-4C58-A64B-327AC49A3A57",
+				"C57146F4-B117-4CA3-A75E-2E57C4377EC6",
+				"BB6F8488-7BE3-40E9-91A5-99E914179A3B",
+				"A0E36B86-5BC4-4FBA-A511-A7A32F1918F0",
+				"D1ACE8DD-8811-4975-9E42-14B93AC7006B",
+				"AC3AF340-2367-4A4D-8D5E-9AC3E4BD00FB",
+				"D8ED43A9-D43B-4A05-B075-CA1D7F1A9D4D",
+				"62D27ECF-C740-4A7E-BC15-FA6DDF054B4A",
+				"A9E7DF58-487D-4803-AAB8-2B2F2C59F9B6",
+				"39EC944A-3926-4B77-9C13-E5EBEB07BA09",
+				"B9AB8453-5687-4C9F-A4A6-E79AEF6178F3",
+				"8E6F5C8A-82AB-4A65-8236-DD7186D4B467",
+				"24AF2B2B-A5B4-4891-AC33-35B954D08CBD",
+				"9399ED81-5352-4F4C-9645-46A2D0A09694",
+				"F8162D09-C1D3-45DE-97D8-F5E635FC9487",
+				"AFAFD0EC-F58E-4332-AFDF-7DDB99EC0B17",
+				"EFC1BD94-6BE2-4381-B087-ED56C2395F37",
+				"21F48F6F-8936-44AE-85E2-B274C34320FB",
+				"ACFA1992-A8A5-430F-9988-20572DA25387",
+				"5B8EA9BB-6D68-442B-9FD8-5FEDB6D587D6",
+				"BA0FEC3E-7939-443D-8A6C-54AE9058AAD1",
+				"439A74FD-750B-44D3-8965-DE07C4970C40",
+				"2644E9A6-3920-491B-BDF1-F0320D05739E",
+				"36B5663A-C1C5-4EB2-B825-D14672193A36",
+				"A077B3E8-9B43-46EB-871C-B18215FCEC86",
+				"B6B8EF9D-94D0-432D-BCEF-46E6D3D193AF",
+				"3B589093-3273-480D-A07A-0373CF58B0AC",
+				"12BAB7AF-69FD-41DC-A11F-63D40FB5DAA3",
+				"001DABA6-68F8-40D6-94B4-44CFB0017D91",
+				"7570CE77-F156-4125-90BE-42C0FF925BEB",
+				"369C9324-84BC-4343-8885-B8112CDA14D5",
+				"A667D8F9-F520-4C6F-B14E-B644DB465E5C",
+				"84F1360D-1D0B-46F4-92E2-A102F765076D",
+				"B514797C-51BD-486A-8513-82D6833D583A",
+				"E1CA3F1F-5A3B-4AC2-8F8B-8F958A5495DC",
+				"D55786F3-E124-413A-8D0E-1079DED5E55B",
+				"B1976A6A-2404-4F03-8E51-62C6774B633E",
+				"3803BEBB-A32B-4C1A-8ADA-518224775EA1",
+				"6EC5FF97-8C12-4969-B952-07D35FE7F1F4",
+				"F1CD6079-17FD-4126-9C74-D2EE8E20669B",
+				"4E1D1B30-C31F-419D-A790-A8F086C58CC5",
+				"A2760271-354E-4A96-BA81-4A4772D99E2F",
+				"73EAF446-F750-4012-96B0-5D1EFD250FF9",
+				"9DDE0AB5-78EB-4888-BDF4-144ED12F1AB0",
+				"CF65F01A-9AC8-451A-AD05-7EE8FE8DCD03",
+				"0CF33017-1185-46FC-A1F1-C90333C87785"
+			],
+			"isa": "PBXGroup",
+			"name": "internal",
+			"path": "internal",
+			"sourceTree": "<group>"
+		},
+		"B1976A6A-2404-4F03-8E51-62C6774B633E": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_structseq.h",
+			"sourceTree": "<group>"
+		},
+		"B1B53E4E-B4C8-4082-B484-465D5CAD30D9": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "OscOutboundPacketStream.h",
+			"sourceTree": "<group>"
+		},
+		"B1C95D30-31DF-4585-B7F5-049D1897E8EB": {
+			"fileRef": "37477535-95DA-4F18-9B63-0C776CBA8B00",
+			"isa": "PBXBuildFile"
+		},
+		"B1E79CA3-B2D7-4093-8343-B63BDD6779CD": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2CollideEdge.cpp",
+			"sourceTree": "<group>"
+		},
+		"B36E7CEE-C18A-4A41-BBFC-68DBC8B721B8": {
+			"fileRef": "D83DA304-4B88-4C39-80AB-96126F89A3C7",
+			"isa": "PBXBuildFile"
+		},
+		"B4D2F4C2-804A-4F18-B9F0-D73824BE89E9": {
+			"fileRef": "DE4101E5-AF70-4851-8296-F733B1E0F074",
+			"isa": "PBXBuildFile"
+		},
+		"B4DBEC3A-EEFC-4A83-BED3-DEF3A8A8D14E": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2Stat.h",
+			"sourceTree": "<group>"
+		},
+		"B4F30565-32FA-46EB-9412-A32C3B5600AA": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "TimerListener.h",
+			"sourceTree": "<group>"
+		},
+		"B514797C-51BD-486A-8513-82D6833D583A": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_signal.h",
+			"sourceTree": "<group>"
+		},
+		"B5188685-F8A2-4A8B-9D4A-FBEE838C5DC4": {
+			"children": [
+				"BD1420CB-4277-41EC-ADFD-02E9D162447C",
+				"95FC37B2-075A-47CB-9CFF-432426DB1399"
+			],
+			"isa": "PBXGroup",
+			"name": "src",
+			"path": "src",
+			"sourceTree": "<group>"
+		},
+		"B553731C-1555-4526-8428-16D5B6F83C05": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2DistanceJoint.cpp",
+			"sourceTree": "<group>"
+		},
+		"B605BD6E-0F43-478E-9465-3AD5D95C8068": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxMediaPipeUtils.cpp",
+			"sourceTree": "<group>"
+		},
+		"B6B8EF9D-94D0-432D-BCEF-46E6D3D193AF": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_pyerrors.h",
+			"sourceTree": "<group>"
+		},
+		"B6CB7CAD-FB5C-4370-9BAD-AA8028A0ABA0": {
+			"fileRef": "029E5F10-3270-403C-A4AE-493B7E09EF46",
+			"isa": "PBXBuildFile"
+		},
+		"B744AEDC-FF9E-4B90-BA1A-EEF71A2F0202": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "IpEndpointName.cpp",
+			"sourceTree": "<group>"
+		},
+		"B7971BEF-4258-44ED-86EA-6D080695ADB0": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxMediaPipeFrame.h",
+			"sourceTree": "<group>"
+		},
+		"B90BD48B-568E-4B6E-AA2E-34CDE7790440": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2World.cpp",
+			"sourceTree": "<group>"
+		},
+		"B9AB8453-5687-4C9F-A4A6-E79AEF6178F3": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_hamt.h",
+			"sourceTree": "<group>"
+		},
+		"BA0FEC3E-7939-443D-8A6C-54AE9058AAD1": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_object.h",
+			"sourceTree": "<group>"
+		},
+		"BB4B014C10F69532006C3DED": {
+			"children": [
+				"CA7DCEA5-E1A5-44F5-97FB-DA0ECA7F55E7",
+				"5B2DCCD3-15BF-4D1E-B108-D80925060A29",
+				"DD9BCFC8-745E-4DFF-AA6D-3348A76A952D"
+			],
+			"isa": "PBXGroup",
+			"name": "addons",
+			"path": "/Users/joseassizalcarazbaxter/Documents/UNA/POSGRADO/2025_1/PyA/of_v0.12.1_osx_release/addons",
+			"sourceTree": "<absolute>"
+		},
+		"BB64ED2F-F48C-4D64-8C7B-5650CA822AD3": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxMediaPipePlayback.cpp",
+			"sourceTree": "<group>"
+		},
+		"BB6F8488-7BE3-40E9-91A5-99E914179A3B": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_frame.h",
+			"sourceTree": "<group>"
+		},
+		"BC461024-5B63-4DF6-94C5-BAF1DE2F51B3": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2Fixture.h",
+			"sourceTree": "<group>"
+		},
+		"BCA0CA26-1F16-482E-8605-A17E34901077": {
+			"fileRef": "CE46E372-A7F5-4019-AFC9-C23594BE0EA2",
+			"isa": "PBXBuildFile"
+		},
+		"BD1420CB-4277-41EC-ADFD-02E9D162447C": {
+			"children": [
+				"B744AEDC-FF9E-4B90-BA1A-EEF71A2F0202",
+				"6D8376B2-DCB7-44B8-8FEC-36CEDFCA2F40",
+				"29548823-BDA4-4860-895A-8F03B98FB033",
+				"40819007-F825-4681-904F-53B5C168EAF9",
+				"B4F30565-32FA-46EB-9412-A32C3B5600AA",
+				"876F7D72-745B-492A-A049-3474A101AAE5",
+				"59DB6D85-A916-4D07-8C44-59DBD1A105B9"
+			],
+			"isa": "PBXGroup",
+			"name": "ip",
+			"path": "ip",
+			"sourceTree": "<group>"
+		},
+		"BDB23080-38B1-436C-B149-0E00F8F9CC8F": {
+			"fileRef": "C021DE09-D83F-4D19-9367-C3A321DB401A",
+			"isa": "PBXBuildFile"
+		},
+		"BE9192C5-71E2-41E2-9CC6-7904EC46B833": {
+			"fileRef": "871A476F-4BF4-40A4-9B0B-7F16FA8D1A26",
+			"isa": "PBXBuildFile"
+		},
+		"BEDEC51E-4919-4493-B506-C96EB7C0A093": {
+			"children": [
+				"EBAF729D-5E52-4C52-9B22-AC5EA49E29C5"
+			],
+			"isa": "PBXGroup",
+			"name": "stl",
+			"path": "stl",
+			"sourceTree": "<group>"
+		},
+		"BEECB048-DE48-4A3D-A32A-61EF28C47BC9": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2Island.cpp",
+			"sourceTree": "<group>"
+		},
+		"BFDC547E-D8A3-4A46-A6CB-EBBCA35ECF31": {
+			"fileRef": "339B146C-0FD8-4110-9574-089152A33EFD",
+			"isa": "PBXBuildFile"
+		},
+		"BFEE66A3-EF17-401E-9AC4-68C7572B076D": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "setobject.h",
+			"sourceTree": "<group>"
+		},
+		"C01A50F8-1D55-4063-9DC2-1BA069A6E770": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2Island.h",
+			"sourceTree": "<group>"
+		},
+		"C021DE09-D83F-4D19-9367-C3A321DB401A": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxMediaPipeFrame.cpp",
+			"sourceTree": "<group>"
+		},
+		"C1BA0834-D3B8-45B1-A899-4E9E9BF6CAC1": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxBox2d.cpp",
+			"sourceTree": "<group>"
+		},
+		"C1D98785-AA0F-4595-95E4-DF331C75C2CF": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxBox2dJoint.cpp",
+			"sourceTree": "<group>"
+		},
+		"C270E7D6-ADE7-444D-ACAE-890A01D07577": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "weakrefobject.h",
+			"sourceTree": "<group>"
+		},
+		"C2DEF2AB-93C7-4906-862F-14958D38D2A2": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "Fixed.h",
+			"sourceTree": "<group>"
+		},
+		"C3169B7E-D331-4E76-BD71-178ECE02CBF7": {
+			"children": [
+				"3567E5D2-6FBA-408E-80B8-1ED043BC55A5",
+				"281466B3-2F36-428E-BF73-D0C599829821"
+			],
+			"isa": "PBXGroup",
+			"name": "Contributions",
+			"path": "Contributions",
+			"sourceTree": "<group>"
+		},
+		"C4363A2E-9F77-4F8C-B50B-44360EEE96DA": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "floatobject.h",
+			"sourceTree": "<group>"
+		},
+		"C438CAD7-661A-4B0B-AE79-45E28F6E5236": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxBox2dRect.h",
+			"sourceTree": "<group>"
+		},
+		"C44EA152-E1F1-4CC0-819D-9B74580F0002": {
+			"fileRef": "C1D98785-AA0F-4595-95E4-DF331C75C2CF",
+			"isa": "PBXBuildFile"
+		},
+		"C4EA8180-913D-4BFC-8704-75F0E48EB461": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "funcobject.h",
+			"sourceTree": "<group>"
+		},
+		"C522BF3F-87BE-476B-BA18-B8F819CDAE96": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "enumobject.h",
+			"sourceTree": "<group>"
+		},
+		"C57146F4-B117-4CA3-A75E-2E57C4377EC6": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_format.h",
+			"sourceTree": "<group>"
+		},
+		"C5B6653F-B440-4343-92A8-2C102385026E": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pybind11.h",
+			"sourceTree": "<group>"
+		},
+		"C68E3C6C-C8C2-4A3B-B98C-3DFEB1142798": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2ParticleGroup.cpp",
+			"sourceTree": "<group>"
+		},
+		"C7BAACE3-C43D-4B41-8424-21CF72178EB3": {
+			"fileRef": "A313C07C-A72E-4FD1-8851-E8279BD0999C",
+			"isa": "PBXBuildFile"
+		},
+		"C7C6B0DA-CF60-402D-9392-61CCCEBAEB09": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2TimeOfImpact.cpp",
+			"sourceTree": "<group>"
+		},
+		"C82CC4C2-5A3E-484D-AD65-2708D77DAC3F": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2StackAllocator.cpp",
+			"sourceTree": "<group>"
+		},
+		"C83F08BC-0036-4977-BCEB-CDAB1F52F3C5": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pytypes.h",
+			"sourceTree": "<group>"
+		},
+		"C9227B7E-CD1D-49A2-B944-C52F9499EBD3": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "object.h",
+			"sourceTree": "<group>"
+		},
+		"C93135D2-C802-486C-AECA-650F8657ADD8": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2ContactSolver.cpp",
+			"sourceTree": "<group>"
+		},
+		"C9440221-2FE8-40B5-9329-17A77CF6D6F8": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pystate.h",
+			"sourceTree": "<group>"
+		},
+		"CA74CB6D-C3F8-4B51-BDE2-A6C7257801B5": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "descr.h",
+			"sourceTree": "<group>"
+		},
+		"CA7DCEA5-E1A5-44F5-97FB-DA0ECA7F55E7": {
+			"children": [
+				"CF9FEF29-FA57-4F9E-9D22-A04538FFCF14",
+				"5C89CFF4-B2D2-428D-BB8D-52551BC78BAB"
+			],
+			"isa": "PBXGroup",
+			"name": "ofxBox2d",
+			"path": "ofxBox2d",
+			"sourceTree": "<group>"
+		},
+		"CA9310E6-3687-4151-90D9-32B815287439": {
+			"children": [
+				"6084E340-BD75-4E56-B64C-071682243AD3",
+				"F7722344-716C-4A19-BF2E-C8996465BD02",
+				"24588418-5CF9-40F4-AEF7-FB0544A390F1",
+				"3D0E4841-1A44-410E-B137-8331A2DF9081",
+				"24662453-23BE-4D1D-8335-6122212FEA2B",
+				"52E2DDAC-13A2-44B3-824F-02A41EBC1426",
+				"CED3BA47-7E81-4BE4-869A-D12B9E573898",
+				"5C3A82A3-1766-4AD8-A9D6-7C0BED9C3315",
+				"DC7A1AFA-F96C-49CC-95EA-E0D1BA74AC48",
+				"4B575616-075F-4B9A-845E-89EC15AB6570",
+				"A3D908B6-086C-4ACF-9B8B-E7FBEA44B4B4",
+				"2AF0D902-4510-45B6-8FF9-FDDE5A7A72EC",
+				"CE437BF4-97C4-4F19-AB5A-531C03CDE8D5",
+				"44F94FB0-6691-416B-A0A3-1BFB4267A7DA",
+				"C4363A2E-9F77-4F8C-B50B-44360EEE96DA",
+				"87358E3D-9FDE-4697-9268-888FC795E7FD",
+				"C4EA8180-913D-4BFC-8704-75F0E48EB461",
+				"42DE564A-767B-4200-A69B-25BFA3C0CFA8",
+				"046512DD-B140-46C7-8A93-786DA0657F21",
+				"0DB1FBCC-5CBF-41AF-92C6-C25FCBFEF2A7",
+				"37E1631F-C422-4A1B-BF3F-185AA2EFCA87",
+				"74E71C34-1CA7-46C3-974B-4E482E2B88A0",
+				"3D223313-377C-4157-BAC6-8C3019B2D4EF",
+				"FE39DA30-B09F-43EA-BD39-54C7E2CC6857",
+				"77B94C9B-8A5F-4926-83FC-90F803A1BB49",
+				"C9227B7E-CD1D-49A2-B944-C52F9499EBD3",
+				"348427EA-DE69-4751-9473-C2AEEAB0A915",
+				"8ABB8BB5-ECFC-4063-9726-0A395465674A",
+				"62B6471B-58EF-4DA9-A078-B2A63D3ACC02",
+				"CBB4A78A-FFBC-4A03-B8BB-7659B78BC00C",
+				"964B2456-ECAB-41CB-9628-8B30D2C3B9A4",
+				"3C8BF912-CE3C-45CA-8AA9-71938A5338D2",
+				"81077E04-0FD9-4A71-8511-126F29710A3D",
+				"449533D4-AA24-4801-B1A0-AE8988D5D62A",
+				"3D279BB6-BF58-49B4-AFB9-EABD6FC481D9",
+				"6D581685-D475-48F4-890D-17E6FB45D4E3",
+				"7066DACF-C1B3-46C7-8512-449F06C762C4",
+				"C9440221-2FE8-40B5-9329-17A77CF6D6F8",
+				"F2E17B98-E53A-404B-86D7-1B1F6391A844",
+				"3209D97B-F349-4D1E-863C-D52A96B582DA",
+				"625F4E09-2503-4FC0-8332-9FA1FB498204",
+				"8A46A8F4-CD27-41A4-9AF9-33F3DCF43D75",
+				"1B55F606-D4A0-46CC-A533-C91FE3FED1B8",
+				"D6D7B585-EF9F-4211-BC52-6157AF7A7CBE",
+				"3FC25C16-0592-46A5-9584-90E15D4FA4E9",
+				"1BD45D3D-8B55-4362-B502-AC7B7255AD3E",
+				"6AA9F559-05EF-4C55-A61E-66FB82FAA311",
+				"C270E7D6-ADE7-444D-ACAE-890A01D07577"
+			],
+			"isa": "PBXGroup",
+			"name": "cpython",
+			"path": "cpython",
+			"sourceTree": "<group>"
+		},
+		"CACB142D-D421-435D-892B-05C697A6A082": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_dict.h",
+			"sourceTree": "<group>"
+		},
+		"CB2D84DC-0A2A-4469-ABE2-168A4EDA939E": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "rangeobject.h",
+			"sourceTree": "<group>"
+		},
+		"CB4684F3-B00B-4F17-B1BC-E374CA90930A": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxOsc.h",
+			"sourceTree": "<group>"
+		},
+		"CBB4A78A-FFBC-4A03-B8BB-7659B78BC00C": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pthread_stubs.h",
+			"sourceTree": "<group>"
+		},
+		"CBDCA70F-3171-44C4-900E-48C2B6382C00": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2PolygonShape.h",
+			"sourceTree": "<group>"
+		},
+		"CC2D5E74-9D98-4C41-9449-4790DE6625A7": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "compiled.mach-o.dylib",
+			"name": "libpython3.11.dylib",
+			"sourceTree": "<group>"
+		},
+		"CC4DDBF9-49A0-4A41-A0D6-19ECAB90A98D": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2Timer.cpp",
+			"sourceTree": "<group>"
+		},
+		"CE3F7501-46CD-4AE5-9CB0-7E5B70B07BCD": {
+			"fileRef": "3ABEDC3A-678A-4F45-86B6-080AF4FBB604",
+			"isa": "PBXBuildFile"
+		},
+		"CE437BF4-97C4-4F19-AB5A-531C03CDE8D5": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "fileobject.h",
+			"sourceTree": "<group>"
+		},
+		"CE46E372-A7F5-4019-AFC9-C23594BE0EA2": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxMediaPipePose.cpp",
+			"sourceTree": "<group>"
+		},
+		"CED3BA47-7E81-4BE4-869A-D12B9E573898": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "code.h",
+			"sourceTree": "<group>"
+		},
+		"CF65F01A-9AC8-451A-AD05-7EE8FE8DCD03": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_unionobject.h",
+			"sourceTree": "<group>"
+		},
+		"CF9FEF29-FA57-4F9E-9D22-A04538FFCF14": {
+			"children": [
+				"3FD246C8-2962-49AD-8CD1-69BB3CB542CC",
+				"8E32819A-1410-4685-979B-AC8FA80B2118",
+				"DC78EFE3-9326-4B77-87F5-B1B3E4DDAED1"
+			],
+			"isa": "PBXGroup",
+			"name": "libs",
+			"path": "libs",
+			"sourceTree": "<group>"
+		},
+		"CFF0BE5D-54B0-4B8D-A777-4F7AAD514201": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "iostream.h",
+			"sourceTree": "<group>"
+		},
+		"D08C60DF-B07C-473F-A39D-D5CA7F6AD727": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxMediaPipeOscSender.cpp",
+			"sourceTree": "<group>"
+		},
+		"D16F4627-3939-4957-8E7F-12E546283DC9": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2WheelJoint.h",
+			"sourceTree": "<group>"
+		},
+		"D1A21C9B-5C33-43A5-A606-FB240BFC1E63": {
+			"fileRef": "AA671965-976C-407E-BED3-2F6132074A5F",
+			"isa": "PBXBuildFile"
+		},
+		"D1ACE8DD-8811-4975-9E42-14B93AC7006B": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_gc.h",
+			"sourceTree": "<group>"
+		},
+		"D245B974-2CEF-4B35-BFE9-A041AA7F7805": {
+			"fileRef": "A0588E8B-9323-44C0-8E63-EB68AAD7DAD5",
+			"isa": "PBXBuildFile"
+		},
+		"D3C0DB92-B4C4-40F1-95AB-79224BD2EBBD": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "sliceobject.h",
+			"sourceTree": "<group>"
+		},
+		"D3C555FD-8E5E-4839-8429-9F232B2EAD54": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "tensor.h",
+			"sourceTree": "<group>"
+		},
+		"D45D2198-41E1-41A0-8EF6-C8AD4B5C0F56": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pyerrors.h",
+			"sourceTree": "<group>"
+		},
+		"D5414B59-5132-43D4-863C-642ADD492B55": {
+			"fileRef": "40F03EED-C7E2-44A0-AC9B-E1B47DA28AC0",
+			"isa": "PBXBuildFile"
+		},
+		"D55786F3-E124-413A-8D0E-1079DED5E55B": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_strhex.h",
+			"sourceTree": "<group>"
+		},
+		"D67960AD-6CC5-4BAE-9DEE-B684CBE252BB": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pymacro.h",
+			"sourceTree": "<group>"
+		},
+		"D6D7B585-EF9F-4211-BC52-6157AF7A7CBE": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "traceback.h",
+			"sourceTree": "<group>"
+		},
+		"D7C46602-9C58-4655-A1F0-1BEB84A8BA29": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2DynamicTree.cpp",
+			"sourceTree": "<group>"
+		},
+		"D7FECC51-A38B-4CAA-98A4-15E9A6691601": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "NetworkingUtils.cpp",
+			"sourceTree": "<group>"
+		},
+		"D83DA304-4B88-4C39-80AB-96126F89A3C7": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxMediaPipeTrackedObject.cpp",
+			"sourceTree": "<group>"
+		},
+		"D89DD274-D1CD-436A-BC76-D2D4932A4C75": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pymath.h",
+			"sourceTree": "<group>"
+		},
+		"D8ED43A9-D43B-4A05-B075-CA1D7F1A9D4D": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_getopt.h",
+			"sourceTree": "<group>"
+		},
+		"D92494E6-FD08-40E8-BF2A-62FDEC9076CD": {
+			"fileRef": "EEF91D3D-5983-44FD-A10C-966B914C0DF7",
+			"isa": "PBXBuildFile"
+		},
+		"DA058F04-6F9A-4124-921A-C05B4BD0E3F6": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "weakrefobject.h",
+			"sourceTree": "<group>"
+		},
+		"DA55C4E8-A425-439F-A806-4FEA698E03E5": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pydtrace.h",
+			"sourceTree": "<group>"
+		},
+		"DAA1B9C6-8338-430D-B4A6-E8B138462156": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2VoronoiDiagram.cpp",
+			"sourceTree": "<group>"
+		},
+		"DB1F050E-AA52-4F63-880B-04B8EDCBB351": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxBox2dEdge.cpp",
+			"sourceTree": "<group>"
+		},
+		"DB469384-5D55-466E-8D91-E725C0323315": {
+			"fileRef": "F3CC6E1A-67E2-4DBE-A912-5EFBB2522228",
+			"isa": "PBXBuildFile"
+		},
+		"DBC7A06A-E771-475C-8AF3-BCAE444800B4": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "floatobject.h",
+			"sourceTree": "<group>"
+		},
+		"DC0F8692-7468-4CF8-A2F9-7D7D9B02A9C0": {
+			"fileRef": "6B48B668-866C-4F38-B5E3-451681F2C194",
+			"isa": "PBXBuildFile"
+		},
+		"DC78EFE3-9326-4B77-87F5-B1B3E4DDAED1": {
+			"children": [
+				"C3169B7E-D331-4E76-BD71-178ECE02CBF7"
+			],
+			"isa": "PBXGroup",
+			"name": "liquidfun",
+			"path": "liquidfun",
+			"sourceTree": "<group>"
+		},
+		"DC7A1AFA-F96C-49CC-95EA-E0D1BA74AC48": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "complexobject.h",
+			"sourceTree": "<group>"
+		},
+		"DCE08E93-3774-4FB8-AEBA-16BC3110B62E": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2FrictionJoint.cpp",
+			"sourceTree": "<group>"
+		},
+		"DD1EEDB5-6DDC-416A-BF1D-D20E2432BC80": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2Collision.h",
+			"sourceTree": "<group>"
+		},
+		"DD9BCFC8-745E-4DFF-AA6D-3348A76A952D": {
+			"children": [
+				"A393841A-AE98-4924-ADF6-A9A6761E722A",
+				"44F2B504-5363-48B4-89F9-463C818B84D4"
+			],
+			"isa": "PBXGroup",
+			"name": "ofxOsc",
+			"path": "ofxOsc",
+			"sourceTree": "<group>"
+		},
+		"DE0B0441-28C4-4C00-93F0-A0CB0DCA0C14": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxBox2dPolygonUtils.cpp",
+			"sourceTree": "<group>"
+		},
+		"DE4101E5-AF70-4851-8296-F733B1E0F074": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxBox2dParticleSystem.cpp",
+			"sourceTree": "<group>"
+		},
+		"DEEB25BC-CF5F-4D28-9788-71A65377D493": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "common.h",
+			"sourceTree": "<group>"
+		},
+		"DFC3A2FA-8343-4737-9820-8362852C02ED": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxBox2dUtils.cpp",
+			"sourceTree": "<group>"
+		},
+		"DFE16CBB-ECB0-4C27-9000-365947EB75B1": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2MouseJoint.cpp",
+			"sourceTree": "<group>"
+		},
+		"E071AD1A-AF70-4C2D-BE79-6DCE5FCC4FB3": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "iterobject.h",
+			"sourceTree": "<group>"
+		},
+		"E1118393-C4C6-4E11-81D2-E8923B3B544A": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2IntrusiveList.h",
+			"sourceTree": "<group>"
+		},
+		"E1398F86-90D4-43B6-A1A8-1EC4CEE93D67": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2TrackedBlock.h",
+			"sourceTree": "<group>"
+		},
+		"E15F098E-F237-47CC-A430-FD4B7F074701": {
+			"fileRef": "99C73DC1-244B-4576-858B-C87E48091224",
+			"isa": "PBXBuildFile"
+		},
+		"E18BD1CB-E327-4830-9BD3-4D73EE6835E6": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2EdgeAndCircleContact.cpp",
+			"sourceTree": "<group>"
+		},
+		"E1CA3F1F-5A3B-4AC2-8F8B-8F958A5495DC": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_sliceobject.h",
+			"sourceTree": "<group>"
+		},
+		"E21F17A9-94D5-42DF-930D-162D4ED27422": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_bitutils.h",
+			"sourceTree": "<group>"
+		},
+		"E42962A92163ECCD00A6A9E2": {
+			"alwaysOutOfDate": "1",
+			"buildActionMask": "2147483647",
+			"files": [],
+			"inputPaths": [],
+			"isa": "PBXShellScriptBuildPhase",
+			"name": "Run Script — Compile OF",
+			"outputPaths": [],
+			"runOnlyForDeploymentPostprocessing": "0",
+			"shellPath": "/bin/sh",
+			"shellScript": "$OF_CORE_BUILD_COMMAND\n",
+			"showEnvVarsInLog": "0"
+		},
+		"E43B7098-2EFD-41BB-8CFD-60EB0C1458D1": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "common.h",
+			"sourceTree": "<group>"
+		},
+		"E4A5B60F29BAAAE400C2D356": {
+			"buildActionMask": "2147483647",
+			"dstPath": "",
+			"dstSubfolderSpec": "6",
+			"files": [],
+			"isa": "PBXCopyFilesBuildPhase",
+			"runOnlyForDeploymentPostprocessing": "0"
+		},
+		"E4B69B4A0A3A1720003C02F2": {
+			"children": [
+				"191CD6FA2847E21E0085CBB6",
+				"E4B6FCAD0C3E899E008CF71C",
+				"E4EB6923138AFD0F00A09F29",
+				"E4B69E1C0A3A1BDC003C02F2",
+				"191EF70929D778A400F35F26",
+				"BB4B014C10F69532006C3DED",
+				"E4B69B5B0A3A1756003C02F2",
+				"18ED0BE9-046D-42D6-8476-55005745D988"
+			],
+			"isa": "PBXGroup",
+			"sourceTree": "<group>"
+		},
+		"E4B69B4C0A3A1720003C02F2": {
+			"attributes": {
+				"BuildIndependentTargetsInParallel": "YES",
+				"LastUpgradeCheck": "1540"
+			},
+			"buildConfigurationList": "E4B69B4D0A3A1720003C02F2",
+			"compatibilityVersion": "Xcode 3.2",
+			"developmentRegion": "en",
+			"hasScannedForEncodings": "0",
+			"isa": "PBXProject",
+			"knownRegions": [
+				"en",
+				"Base"
+			],
+			"mainGroup": "E4B69B4A0A3A1720003C02F2",
+			"productRefGroup": "E4B69B4A0A3A1720003C02F2",
+			"projectDirPath": "",
+			"projectRoot": "",
+			"targets": [
+				"E4B69B5A0A3A1756003C02F2"
+			]
+		},
+		"E4B69B4D0A3A1720003C02F2": {
+			"buildConfigurations": [
+				"E4B69B4E0A3A1720003C02F2",
+				"E4B69B4F0A3A1720003C02F2"
+			],
+			"defaultConfigurationIsVisible": "0",
+			"defaultConfigurationName": "Release",
+			"isa": "XCConfigurationList"
+		},
+		"E4B69B4E0A3A1720003C02F2": {
+			"baseConfigurationReference": "E4EB6923138AFD0F00A09F29",
+			"buildSettings": {
+				"CODE_SIGN_ENTITLEMENTS": "of.entitlements",
+				"COPY_PHASE_STRIP": "NO",
+				"ENABLE_TESTABILITY": "YES",
+				"GCC_OPTIMIZATION_LEVEL": "0",
+				"GCC_WARN_UNUSED_VARIABLE": "NO",
+				"HEADER_SEARCH_PATHS": [
+					"$(OF_CORE_HEADERS)",
+					"src"
+				],
+				"OTHER_CPLUSPLUSFLAGS": "-D__MACOSX_CORE__"
+			},
+			"isa": "XCBuildConfiguration",
+			"name": "Debug"
+		},
+		"E4B69B4F0A3A1720003C02F2": {
+			"baseConfigurationReference": "E4EB6923138AFD0F00A09F29",
+			"buildSettings": {
+				"CODE_SIGN_ENTITLEMENTS": "of.entitlements",
+				"COPY_PHASE_STRIP": "YES",
+				"GCC_OPTIMIZATION_LEVEL": "3",
+				"GCC_UNROLL_LOOPS": "YES",
+				"HEADER_SEARCH_PATHS": [
+					"$(OF_CORE_HEADERS)",
+					"src"
+				],
+				"OTHER_CPLUSPLUSFLAGS": "-D__MACOSX_CORE__"
+			},
+			"isa": "XCBuildConfiguration",
+			"name": "Release"
+		},
+		"E4B69B580A3A1756003C02F2": {
+			"buildActionMask": "2147483647",
+			"files": [
+				"E4B69E200A3A1BDC003C02F2",
+				"E4B69E210A3A1BDC003C02F2",
+				"40EC0B16-2631-4BA3-8434-E3EAE5B5CDBB",
+				"29CF84EB-3523-46DF-AA01-B8D6BDF1B885",
+				"D245B974-2CEF-4B35-BFE9-A041AA7F7805",
+				"490E0735-C2C3-4C28-AE62-73B03913171F",
+				"F8174B43-B3F0-414F-A6AD-CF4550DA3707",
+				"4C4B6463-1021-4007-B297-D0C738FA906A",
+				"ABFC52C1-C8E3-4DF7-BB2D-10548C27DD57",
+				"5CC5ABF1-4544-446C-B86A-648DC84BCF56",
+				"36730877-B0D0-423B-92A5-9B555E218DA6",
+				"0B6B6FB3-98A5-4042-89CA-CEBBC9777C44",
+				"0647B6A4-3755-4108-BCE4-B90BDEF0D82A",
+				"A320D6C6-73C1-4453-A32F-37E312025163",
+				"23C62127-BFEC-44F2-91FA-29D297F18718",
+				"346A89AE-2B96-4807-8093-F75CE71A9E4C",
+				"E15F098E-F237-47CC-A430-FD4B7F074701",
+				"865196B3-78C0-41DC-839D-BFF0961B8B11",
+				"F00015AF-557B-4A38-9AF8-130610013F30",
+				"5F42DFC6-BFF3-49E7-B6C9-BBF9738DBECD",
+				"290BA55C-A1D0-4B6A-828B-53077CB0D213",
+				"A227A481-DDFE-4B0A-B03B-72CA241A4CE1",
+				"1B0DB31A-4C82-46BE-A089-5EA4D50388F6",
+				"48FD80EE-94AF-46DF-8987-90AA05A94D5E",
+				"4E08EC93-8DAC-4CE9-A62F-E28D4EE5E167",
+				"171C977B-59AF-4BC4-8C3A-8A09D39CDD36",
+				"5CA18C0F-0C87-4235-9DD9-0DC213C6B227",
+				"58425FA1-CF02-45EF-954B-0152EF60BA4B",
+				"A34E2312-5C6C-4A81-8CA2-41221AB9EA4B",
+				"963E117B-57C8-4AB0-959D-91510A78E526",
+				"DB469384-5D55-466E-8D91-E725C0323315",
+				"8EE5BE0D-52EA-4933-B07A-EDD558A983E4",
+				"722F22B2-74B9-4B6A-93A2-046FA75782A6",
+				"1F092DA9-EE7B-44DD-B1F0-615C80AEFDBB",
+				"7DB2336C-F997-42AB-B27F-DE0A434541BD",
+				"AED13D06-F8C3-4759-A768-45B2F298DDFD",
+				"740369C5-A2CB-4667-A82B-2601F2FFD1BE",
+				"908CD678-51E5-4F2E-818D-9F8B035AEF85",
+				"70660D7E-BDF8-4B06-8AF2-8154D1973152",
+				"300D8578-B20C-4905-A7CF-D2E08E7C88C0",
+				"DC0F8692-7468-4CF8-A2F9-7D7D9B02A9C0",
+				"545CDF3A-FD6A-4A81-A476-CCCE91160E70",
+				"654167CA-7157-4887-9EEF-A83EE138BA71",
+				"F2C4CABE-01B0-4D68-B211-41B4815611F6",
+				"BE9192C5-71E2-41E2-9CC6-7904EC46B833",
+				"D1A21C9B-5C33-43A5-A606-FB240BFC1E63",
+				"68BEE4DB-E330-4281-BAE1-7E2406408939",
+				"8DF0DCB4-B0AE-435C-97A6-7D0BE8F90FDB",
+				"71203792-488F-4675-A726-AA1C01419E1C",
+				"836B794D-774D-4A19-9849-6B109D6FC96C",
+				"ABB4038B-BAC5-4899-BD69-A6A958FBE09E",
+				"B6CB7CAD-FB5C-4370-9BAD-AA8028A0ABA0",
+				"390D7F11-0C16-4490-A027-21B4E55C2496",
+				"7C3DE85C-4DA6-4CB5-AD30-C1E12F443A65",
+				"26EC8E04-21C7-4669-97A3-10DD1196D392",
+				"CE3F7501-46CD-4AE5-9CB0-7E5B70B07BCD",
+				"91E8DB6E-5B6C-43FC-9FEE-5F63B8AD94DF",
+				"468D9711-AE50-4609-BF79-7C63DE3F6C36",
+				"0F4A5AEA-0CEB-43A4-BE3B-9791D8F12AE7",
+				"90E59A1A-5D56-452B-99D3-53904404B55B",
+				"D5414B59-5132-43D4-863C-642ADD492B55",
+				"877ED17F-3D8C-483D-9EA0-F123C349073F",
+				"3029D1C9-E00E-4FCD-B70F-90E1A92F124C",
+				"17010AFD-658E-424D-8F98-7FDEBBCABDAD",
+				"C44EA152-E1F1-4CC0-819D-9B74580F0002",
+				"B4D2F4C2-804A-4F18-B9F0-D73824BE89E9",
+				"8EBC54E7-C890-4CCE-BAC5-E80C07F39F08",
+				"F3F30E7A-4215-4C43-84D9-A8F16B6355A0",
+				"8B6F7CFA-50A2-440F-BCF1-52C8DD32A038",
+				"AE713D08-1F62-4101-910D-8CA51A2B83B5",
+				"A05C8622-EE3F-4AE1-B72A-3C17E05C326F",
+				"93B7AF5C-5849-4CF8-A727-48F3EA4E416D",
+				"C7BAACE3-C43D-4B41-8424-21CF72178EB3",
+				"F937F8C0-4D9F-41CE-87F8-C688DDD86FDA",
+				"BDB23080-38B1-436C-B149-0E00F8F9CC8F",
+				"FFAACBB1-E722-4ABA-93EC-2246AEC769D3",
+				"D92494E6-FD08-40E8-BF2A-62FDEC9076CD",
+				"7DB70A87-6738-457B-A7C9-790FF6EB374B",
+				"A11C2A59-20B0-476B-832F-C0099BEFB450",
+				"EE3AE38D-4A0E-4743-8B6E-2AD4F2700EE4",
+				"BCA0CA26-1F16-482E-8605-A17E34901077",
+				"71B84ED6-70A6-4732-B483-586A40D7FF0F",
+				"BFDC547E-D8A3-4A46-A6CB-EBBCA35ECF31",
+				"B36E7CEE-C18A-4A41-BBFC-68DBC8B721B8",
+				"8ED65BFD-CFF4-483C-9A0B-65A96A454C6F",
+				"5B273CDF-774E-484E-8A11-F2F3A1151380",
+				"5554364B-840F-47D7-ACB2-8B0C36E8B5E4",
+				"79D2DC1B-3EE8-49F8-A688-A998CDE554D0",
+				"B1C95D30-31DF-4585-B7F5-049D1897E8EB",
+				"41989BEB-5C2D-4763-8ED3-A8A9A8FA8E92",
+				"74A33E4D-A7AD-4352-A103-3BC26BA2FA54",
+				"1AE0BC3A-5384-4114-AD7C-ECC36FCC9CDA",
+				"F141644D-F82D-45DC-8BFC-5B5B3E854A6E",
+				"A0C8A1F7-7CC3-4190-BA9C-6FBE58838CB4",
+				"F844D794-8D09-4581-94AF-1BF4212D55BC",
+				"F4868D85-8936-4B82-98D3-DF1AE7D1477A",
+				"E788B8CD-070E-4FC0-BB34-B01D18C37D6E",
+				"ED4CE2FF-DCA7-4B1C-B202-7814A366DF00"
+			],
+			"isa": "PBXSourcesBuildPhase",
+			"runOnlyForDeploymentPostprocessing": "0"
+		},
+		"E4B69B590A3A1756003C02F2": {
+			"buildActionMask": "2147483647",
+			"files": [],
+			"isa": "PBXFrameworksBuildPhase",
+			"runOnlyForDeploymentPostprocessing": "0"
+		},
+		"E4B69B5A0A3A1756003C02F2": {
+			"buildConfigurationList": "E4B69B5F0A3A1757003C02F2",
+			"buildPhases": [
+				"E42962A92163ECCD00A6A9E2",
+				"E4B69B580A3A1756003C02F2",
+				"E4B69B590A3A1756003C02F2",
+				"E4C2427710CC5ABF004149E2",
+				"E4A5B60F29BAAAE400C2D356",
+				"19B789C429E5AB4A0082E9B8"
+			],
+			"buildRules": [],
+			"dependencies": [],
+			"isa": "PBXNativeTarget",
+			"name": "nuevoOF",
+			"productName": "myOFApp",
+			"productReference": "E4B69B5B0A3A1756003C02F2",
+			"productType": "com.apple.product-type.application"
+		},
+		"E4B69B5B0A3A1756003C02F2": {
+			"explicitFileType": "wrapper.application",
+			"includeInIndex": "0",
+			"isa": "PBXFileReference",
+			"path": "nuevoOFDebug.app",
+			"sourceTree": "BUILT_PRODUCTS_DIR"
+		},
+		"E4B69B5F0A3A1757003C02F2": {
+			"buildConfigurations": [
+				"E4B69B600A3A1757003C02F2",
+				"E4B69B610A3A1757003C02F2"
+			],
+			"defaultConfigurationIsVisible": "0",
+			"defaultConfigurationName": "Release",
+			"isa": "XCConfigurationList"
+		},
+		"E4B69B600A3A1757003C02F2": {
+			"baseConfigurationReference": "E4EB6923138AFD0F00A09F29",
+			"buildSettings": {
+				"ARCHS": "$(ARCHS_STANDARD)",
+				"COPY_PHASE_STRIP": "NO",
+				"FRAMEWORK_SEARCH_PATHS": "$(inherited)",
+				"GCC_DYNAMIC_NO_PIC": "NO",
+				"GCC_PREPROCESSOR_DEFINITIONS": [
+					"OF_ADDON_HAS_OFX_MEDIAPIPE_PYTHON"
+				],
+				"HEADER_SEARCH_PATHS": [
+					"$(OF_CORE_HEADERS)",
+					"src",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxBox2d/libs",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxBox2d/libs/Box2D",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxBox2d/libs/Box2D/Collision",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxBox2d/libs/Box2D/Collision/Shapes",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxBox2d/libs/Box2D/Common",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxBox2d/libs/Box2D/Dynamics",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxBox2d/libs/Box2D/Dynamics/Contacts",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxBox2d/libs/Box2D/Dynamics/Joints",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxBox2d/libs/Box2D/Particle",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxBox2d/libs/Box2D/Rope",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxBox2d/libs/Triangle",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxBox2d/libs/liquidfun",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxBox2d/libs/liquidfun/Contributions",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxBox2d/libs/liquidfun/Contributions/Enhancements",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxBox2d/libs/liquidfun/Contributions/Enhancements/FixedPoint",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxBox2d/libs/liquidfun/Contributions/Utilities",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxBox2d/libs/liquidfun/Contributions/Utilities/ConvexDecomposition",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxBox2d/src",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxMediaPipePython/libs",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxMediaPipePython/libs/pybind11",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxMediaPipePython/libs/pybind11/include",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxMediaPipePython/libs/pybind11/include/pybind11",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxMediaPipePython/libs/pybind11/include/pybind11/detail",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxMediaPipePython/libs/pybind11/include/pybind11/eigen",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxMediaPipePython/libs/pybind11/include/pybind11/stl",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxMediaPipePython/libs/python",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxMediaPipePython/libs/python/include",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxMediaPipePython/libs/python/include/python3.11",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxMediaPipePython/libs/python/include/python3.11/cpython",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxMediaPipePython/libs/python/include/python3.11/internal",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxMediaPipePython/libs/python/lib",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxMediaPipePython/libs/python/lib/osx",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxMediaPipePython/src",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxMediaPipePython/libs/pybind11/include",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxMediaPipePython/libs/python/include/python3.11",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxOsc/libs",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxOsc/libs/oscpack",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxOsc/libs/oscpack/src",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxOsc/libs/oscpack/src/ip",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxOsc/libs/oscpack/src/ip/posix",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxOsc/libs/oscpack/src/osc",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxOsc/src"
+				],
+				"LIBRARY_SEARCH_PATHS": "$(inherited)",
+				"OTHER_LDFLAGS": [
+					"$(OF_CORE_LIBS)",
+					"$(OF_CORE_FRAMEWORKS)",
+					"$(LIB_OF_DEBUG)",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxMediaPipePython/libs/python/lib/osx/libpython3.11.dylib",
+					"-Wl,-rpath,@executable_path/",
+					"/Users/joseassizalcarazbaxter/Documents/UNA/POSGRADO/2025_1/PyA/of_v0.12.1_osx_release/addons/ofxMediaPipePython/libs/python/lib/osx/libpython3.11.dylib"
+				]
+			},
+			"isa": "XCBuildConfiguration",
+			"name": "Debug"
+		},
+		"E4B69B610A3A1757003C02F2": {
+			"baseConfigurationReference": "E4EB6923138AFD0F00A09F29",
+			"buildSettings": {
+				"ARCHS": "$(ARCHS_STANDARD)",
+				"COPY_PHASE_STRIP": "YES",
+				"FRAMEWORK_SEARCH_PATHS": "$(inherited)",
+				"GCC_PREPROCESSOR_DEFINITIONS": [
+					"OF_ADDON_HAS_OFX_MEDIAPIPE_PYTHON"
+				],
+				"HEADER_SEARCH_PATHS": [
+					"$(OF_CORE_HEADERS)",
+					"src",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxBox2d/libs",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxBox2d/libs/Box2D",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxBox2d/libs/Box2D/Collision",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxBox2d/libs/Box2D/Collision/Shapes",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxBox2d/libs/Box2D/Common",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxBox2d/libs/Box2D/Dynamics",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxBox2d/libs/Box2D/Dynamics/Contacts",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxBox2d/libs/Box2D/Dynamics/Joints",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxBox2d/libs/Box2D/Particle",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxBox2d/libs/Box2D/Rope",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxBox2d/libs/Triangle",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxBox2d/libs/liquidfun",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxBox2d/libs/liquidfun/Contributions",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxBox2d/libs/liquidfun/Contributions/Enhancements",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxBox2d/libs/liquidfun/Contributions/Enhancements/FixedPoint",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxBox2d/libs/liquidfun/Contributions/Utilities",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxBox2d/libs/liquidfun/Contributions/Utilities/ConvexDecomposition",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxBox2d/src",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxMediaPipePython/libs",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxMediaPipePython/libs/pybind11",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxMediaPipePython/libs/pybind11/include",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxMediaPipePython/libs/pybind11/include/pybind11",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxMediaPipePython/libs/pybind11/include/pybind11/detail",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxMediaPipePython/libs/pybind11/include/pybind11/eigen",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxMediaPipePython/libs/pybind11/include/pybind11/stl",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxMediaPipePython/libs/python",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxMediaPipePython/libs/python/include",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxMediaPipePython/libs/python/include/python3.11",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxMediaPipePython/libs/python/include/python3.11/cpython",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxMediaPipePython/libs/python/include/python3.11/internal",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxMediaPipePython/libs/python/lib",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxMediaPipePython/libs/python/lib/osx",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxMediaPipePython/src",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxMediaPipePython/libs/pybind11/include",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxMediaPipePython/libs/python/include/python3.11",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxOsc/libs",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxOsc/libs/oscpack",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxOsc/libs/oscpack/src",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxOsc/libs/oscpack/src/ip",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxOsc/libs/oscpack/src/ip/posix",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxOsc/libs/oscpack/src/osc",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxOsc/src"
+				],
+				"LIBRARY_SEARCH_PATHS": "$(inherited)",
+				"OTHER_LDFLAGS": [
+					"$(OF_CORE_LIBS)",
+					"$(OF_CORE_FRAMEWORKS)",
+					"$(LIB_OF_RELEASE)",
+					"../../../../2025_1/PyA/of_v0.12.1_osx_release/addons/ofxMediaPipePython/libs/python/lib/osx/libpython3.11.dylib",
+					"-Wl,-rpath,@executable_path/",
+					"/Users/joseassizalcarazbaxter/Documents/UNA/POSGRADO/2025_1/PyA/of_v0.12.1_osx_release/addons/ofxMediaPipePython/libs/python/lib/osx/libpython3.11.dylib"
+				],
+				"baseConfigurationReference": "E4EB6923138AFD0F00A09F29"
+			},
+			"isa": "XCBuildConfiguration",
+			"name": "Release"
+		},
+		"E4B69E1C0A3A1BDC003C02F2": {
+			"children": [
+				"E4B69E1D0A3A1BDC003C02F2",
+				"E4B69E1E0A3A1BDC003C02F2",
+				"E4B69E1F0A3A1BDC003C02F2"
+			],
+			"isa": "PBXGroup",
+			"path": "src",
+			"sourceTree": "SOURCE_ROOT"
+		},
+		"E4B69E1D0A3A1BDC003C02F2": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "main.cpp",
+			"path": "src/main.cpp",
+			"sourceTree": "SOURCE_ROOT"
+		},
+		"E4B69E1E0A3A1BDC003C02F2": {
+			"explicitFileType": "sourcecode.cpp.cpp",
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"name": "ofApp.cpp",
+			"path": "src/ofApp.cpp",
+			"sourceTree": "SOURCE_ROOT"
+		},
+		"E4B69E1F0A3A1BDC003C02F2": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.c.h",
+			"name": "ofApp.h",
+			"path": "src/ofApp.h",
+			"sourceTree": "SOURCE_ROOT"
+		},
+		"E4B69E200A3A1BDC003C02F2": {
+			"fileRef": "E4B69E1D0A3A1BDC003C02F2",
+			"isa": "PBXBuildFile"
+		},
+		"E4B69E210A3A1BDC003C02F2": {
+			"fileRef": "E4B69E1E0A3A1BDC003C02F2",
+			"isa": "PBXBuildFile"
+		},
+		"E4B6FCAD0C3E899E008CF71C": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "text.plist.xml",
+			"path": "openFrameworks-Info.plist",
+			"sourceTree": "<group>"
+		},
+		"E4C2427710CC5ABF004149E2": {
+			"buildActionMask": "2147483647",
+			"dstPath": "",
+			"dstSubfolderSpec": "10",
+			"files": [],
+			"isa": "PBXCopyFilesBuildPhase",
+			"runOnlyForDeploymentPostprocessing": "0"
+		},
+		"E4EB6923138AFD0F00A09F29": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "text.xcconfig",
+			"path": "Project.xcconfig",
+			"sourceTree": "<group>"
+		},
+		"E6628FBB-5D7F-4832-93CA-38B8876B7547": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "dynamic_annotations.h",
+			"sourceTree": "<group>"
+		},
+		"E788B8CD-070E-4FC0-BB34-B01D18C37D6E": {
+			"fileRef": "F166DBE2-E065-4E4C-ACA1-39D32081EA1E",
+			"isa": "PBXBuildFile"
+		},
+		"E78A1C8D-A994-46E6-A9EE-4734ACEA71C4": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2PolygonAndCircleContact.h",
+			"sourceTree": "<group>"
+		},
+		"E892F5EC-340A-4041-A831-74CA84E378CD": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2BroadPhase.cpp",
+			"sourceTree": "<group>"
+		},
+		"EA5B4333-0F37-426F-90EE-223E410CA756": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxMediaPipePoseTracker.cpp",
+			"sourceTree": "<group>"
+		},
+		"EAA3191F-5726-4377-B4D9-7AD129C612FC": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxMediaPipeFaceTracker.h",
+			"sourceTree": "<group>"
+		},
+		"EB53B0AB-9915-4D27-8A4B-E5BD595AFEE4": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "structmember.h",
+			"sourceTree": "<group>"
+		},
+		"EBAF729D-5E52-4C52-9B22-AC5EA49E29C5": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "filesystem.h",
+			"sourceTree": "<group>"
+		},
+		"EBAF797F-0BEC-41E3-82E3-8A60CB081FB0": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2GearJoint.cpp",
+			"sourceTree": "<group>"
+		},
+		"ED4CE2FF-DCA7-4B1C-B202-7814A366DF00": {
+			"fileRef": "8386135A-311D-4B1A-AC76-744C15701F91",
+			"isa": "PBXBuildFile"
+		},
+		"EE3AE38D-4A0E-4743-8B6E-2AD4F2700EE4": {
+			"fileRef": "BB64ED2F-F48C-4D64-8C7B-5650CA822AD3",
+			"isa": "PBXBuildFile"
+		},
+		"EE70CB97-D153-4267-94A3-CA054581EAC9": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2Particle.cpp",
+			"sourceTree": "<group>"
+		},
+		"EEB515DC-B6BB-46B1-82F0-733575399FBB": {
+			"children": [
+				"7A6B237E-230D-4A9B-8AAC-B7A202D47DC2",
+				"32662F47-8705-4302-B634-D65A37C68193"
+			],
+			"isa": "PBXGroup",
+			"name": "libs",
+			"path": "libs",
+			"sourceTree": "<group>"
+		},
+		"EEB9558B-8DE5-47A1-9A1D-288614BAFFE4": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "traceback.h",
+			"sourceTree": "<group>"
+		},
+		"EEF91D3D-5983-44FD-A10C-966B914C0DF7": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxMediaPipeHandTracker.cpp",
+			"sourceTree": "<group>"
+		},
+		"EFC1BD94-6BE2-4381-B087-ED56C2395F37": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_list.h",
+			"sourceTree": "<group>"
+		},
+		"F00015AF-557B-4A38-9AF8-130610013F30": {
+			"fileRef": "729FC169-F274-4FFF-9A54-078F31EC82F1",
+			"isa": "PBXBuildFile"
+		},
+		"F012D380-C0ED-4553-922A-DCADCB818693": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pyconfig.h",
+			"sourceTree": "<group>"
+		},
+		"F03D9F2F-5F58-40FB-965F-AADC2ED21753": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "marshal.h",
+			"sourceTree": "<group>"
+		},
+		"F044A20B-2674-42E5-951A-9F3A1CC5C13A": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2Shape.h",
+			"sourceTree": "<group>"
+		},
+		"F0D25472-9309-416D-942A-2AF0CAAA848F": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2Fixture.cpp",
+			"sourceTree": "<group>"
+		},
+		"F0FDBFDC-A195-4337-B466-5F6BF223CC25": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_dtoa.h",
+			"sourceTree": "<group>"
+		},
+		"F141644D-F82D-45DC-8BFC-5B5B3E854A6E": {
+			"fileRef": "3F4CCDB5-85EF-473C-AF03-AB3586ED3652",
+			"isa": "PBXBuildFile"
+		},
+		"F166DBE2-E065-4E4C-ACA1-39D32081EA1E": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxOscReceiver.cpp",
+			"sourceTree": "<group>"
+		},
+		"F17A26A6-86D1-428D-BFED-472D92EBB9E1": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2ChainShape.h",
+			"sourceTree": "<group>"
+		},
+		"F1B2E443-1C8D-45F2-B96D-C93921584CA3": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2ChainShape.cpp",
+			"sourceTree": "<group>"
+		},
+		"F1CD6079-17FD-4126-9C74-D2EE8E20669B": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_traceback.h",
+			"sourceTree": "<group>"
+		},
+		"F1DD400A-1FE4-4540-9EE8-8B86F0F40796": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "bytesobject.h",
+			"sourceTree": "<group>"
+		},
+		"F2C4CABE-01B0-4D68-B211-41B4815611F6": {
+			"fileRef": "A23F19F9-0063-4776-B64F-171D555C1E0B",
+			"isa": "PBXBuildFile"
+		},
+		"F2E17B98-E53A-404B-86D7-1B1F6391A844": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pythonrun.h",
+			"sourceTree": "<group>"
+		},
+		"F2F8F709-EE8E-4FB9-9963-52378E540619": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2Joint.cpp",
+			"sourceTree": "<group>"
+		},
+		"F3CC6E1A-67E2-4DBE-A912-5EFBB2522228": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2PolygonAndCircleContact.cpp",
+			"sourceTree": "<group>"
+		},
+		"F3F30E7A-4215-4C43-84D9-A8F16B6355A0": {
+			"fileRef": "DE0B0441-28C4-4C00-93F0-A0CB0DCA0C14",
+			"isa": "PBXBuildFile"
+		},
+		"F4420594-481A-4444-A633-37F7CDA4EC98": {
+			"children": [
+				"F1B2E443-1C8D-45F2-B96D-C93921584CA3",
+				"F17A26A6-86D1-428D-BFED-472D92EBB9E1",
+				"F4899F10-3DB8-45B1-BEB2-D24F909B8CE6",
+				"A916F3CB-009E-43D6-AA64-3679C591B143",
+				"A0588E8B-9323-44C0-8E63-EB68AAD7DAD5",
+				"9B261210-2014-4082-AA48-9C2548DCCA36",
+				"74AAD8D3-90D6-4069-9D68-BEC8B8E99E9C",
+				"CBDCA70F-3171-44C4-900E-48C2B6382C00",
+				"F044A20B-2674-42E5-951A-9F3A1CC5C13A"
+			],
+			"isa": "PBXGroup",
+			"name": "Shapes",
+			"path": "Shapes",
+			"sourceTree": "<group>"
+		},
+		"F4868D85-8936-4B82-98D3-DF1AE7D1477A": {
+			"fileRef": "653A90AF-A0D8-4BC4-8B8D-3C7F0C48FC93",
+			"isa": "PBXBuildFile"
+		},
+		"F4899F10-3DB8-45B1-BEB2-D24F909B8CE6": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "b2CircleShape.cpp",
+			"sourceTree": "<group>"
+		},
+		"F4966B82-5613-4551-9CB4-5E85C2903EA4": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxMediaPipeTracker.h",
+			"sourceTree": "<group>"
+		},
+		"F5804B0B-E0D6-498B-A15E-E0C6662AE155": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2GrowableBuffer.h",
+			"sourceTree": "<group>"
+		},
+		"F66943C2-251D-43E4-9B08-DFF2C7E63AF3": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "gil.h",
+			"sourceTree": "<group>"
+		},
+		"F707F4F7-F868-449B-AB32-003F444361C3": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2PrismaticJoint.h",
+			"sourceTree": "<group>"
+		},
+		"F717CA5E-7942-467A-ABD1-BECCEA806532": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2ContactSolver.h",
+			"sourceTree": "<group>"
+		},
+		"F7722344-716C-4A19-BF2E-C8996465BD02": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "bytearrayobject.h",
+			"sourceTree": "<group>"
+		},
+		"F7F56535-808D-44BD-82CD-316C2AFCD179": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "typeslots.h",
+			"sourceTree": "<group>"
+		},
+		"F8162D09-C1D3-45DE-97D8-F5E635FC9487": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_interp.h",
+			"sourceTree": "<group>"
+		},
+		"F8174B43-B3F0-414F-A6AD-CF4550DA3707": {
+			"fileRef": "E892F5EC-340A-4041-A831-74CA84E378CD",
+			"isa": "PBXBuildFile"
+		},
+		"F844D794-8D09-4581-94AF-1BF4212D55BC": {
+			"fileRef": "A6255655-D138-48B2-98F5-E43A57E1479C",
+			"isa": "PBXBuildFile"
+		},
+		"F8B0CD1D-1784-4979-A358-8AF3D31B2A74": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pycore_blocks_output_buffer.h",
+			"sourceTree": "<group>"
+		},
+		"F937F8C0-4D9F-41CE-87F8-C688DDD86FDA": {
+			"fileRef": "88F60B54-C207-45A6-9943-FEE0CF870CE8",
+			"isa": "PBXBuildFile"
+		},
+		"FAA47716-9585-48B9-B049-23510D65ED2D": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxBox2dPolygon.h",
+			"sourceTree": "<group>"
+		},
+		"FB547D33-4C65-408F-889B-9CBCDF804E24": {
+			"children": [
+				"3ABEDC3A-678A-4F45-86B6-080AF4FBB604",
+				"A84071A8-3E02-416E-9870-BDA638DEB73E"
+			],
+			"isa": "PBXGroup",
+			"name": "Rope",
+			"path": "Rope",
+			"sourceTree": "<group>"
+		},
+		"FC16AC17-5B78-42FF-A83B-B794EB6892BA": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "eigen.h",
+			"sourceTree": "<group>"
+		},
+		"FC4602CD-3874-4D79-828A-0EA741D203DC": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "triangle.h",
+			"sourceTree": "<group>"
+		},
+		"FC4AD9E2-4EC9-4695-8DF4-06C55B931720": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "Python.h",
+			"sourceTree": "<group>"
+		},
+		"FC988C92-0026-484E-94D2-F4FF224CB43B": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "methodobject.h",
+			"sourceTree": "<group>"
+		},
+		"FD50ED4C-AED2-49C9-9AA5-D15BA55298A3": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "pyframe.h",
+			"sourceTree": "<group>"
+		},
+		"FE39DA30-B09F-43EA-BD39-54C7E2CC6857": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "methodobject.h",
+			"sourceTree": "<group>"
+		},
+		"FF2E19AA-B160-4CA4-B253-39883029254B": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "b2ParticleGroup.h",
+			"sourceTree": "<group>"
+		},
+		"FFAACBB1-E722-4ABA-93EC-2246AEC769D3": {
+			"fileRef": "572C2B19-0719-49D0-86D2-16AE24E5FCF1",
+			"isa": "PBXBuildFile"
+		}
+	},
+	"rootObject": "E4B69B4C0A3A1720003C02F2"
+}
