@@ -344,6 +344,39 @@
   - Probar sistema de colisiones
   - Implementar audio reactivo
 
+### 2025-01-27 (Fase 1 - Migración a Nuevo Proyecto)
+- **MIGRACIÓN COMPLETADA**: Código TFI migrado a nuevo proyecto openFrameworks
+- **PROYECTO NUEVO**: `nuevoOF/` generado con openFrameworks Generator
+- **ADDONS CONFIGURADOS**: ofxBox2d, ofxMediaPipePython, ofxOsc
+- **CÓDIGO MIGRADO**: Todos los archivos fuente copiados y adaptados
+- **PROBLEMA IDENTIFICADO**: Framework AGL no existe en macOS moderno
+- **ESTADO COMPILACIÓN**: Código compila pero falla en enlazado por AGL
+- **COMMIT**: 869a76a - "WIP: Migración a nuevo proyecto openFrameworks - Problema AGL pendiente"
+- **PRÓXIMO PASO**: Resolver problema del framework AGL para completar compilación
+
+### 2025-01-27 (Fase 1 - Resolución AGL y Push a GitHub)
+- **PROBLEMA AGL RESUELTO**: Framework AGL comentado en config.osx.default.mk
+- **COMPILACIÓN PARCIAL**: Código compila pero faltan métodos en PhysicsWorld
+- **ERRORES IDENTIFICADOS**: 
+  - `PhysicsWorld::drawSkeleton()` no implementado
+  - `PhysicsWorld::resize(int, int)` no implementado
+- **REPOSITORIO GITHUB**: Proyecto subido exitosamente a https://github.com/assizalcaraz/ISTR_TFI.git
+- **COMMIT PUSH**: 869a76a - "WIP: Migración a nuevo proyecto openFrameworks - Problema AGL pendiente"
+- **PRÓXIMO PASO**: Implementar métodos faltantes para completar compilación
+
+### 2025-01-27 (Fase 1 - Compilación Exitosa)
+- **COMPILACIÓN EXITOSA**: Proyecto TFI compila correctamente en nuevoOF/
+- **MÉTODOS IMPLEMENTADOS**: 
+  - `PhysicsWorld::drawSkeleton()` - Renderizado de cuerpos del esqueleto
+  - `PhysicsWorld::resize(int, int)` - Redimensionamiento del mundo Box2D
+- **WARNINGS**: Solo warnings menores de ofxBox2d (compatibilidad de destructores)
+- **EJECUTABLE GENERADO**: `bin/nuevoOF.app/Contents/MacOS/nuevoOF`
+- **COMANDOS DE EJECUCIÓN**:
+  - `cd bin/nuevoOF.app/Contents/MacOS/ && ./nuevoOF`
+  - `make RunRelease`
+- **ESTADO**: Proyecto listo para pruebas de funcionalidad
+- **PRÓXIMO PASO**: Probar ejecución y funcionalidad básica
+
 ### 2025-01-27 (Fase 1 - Compilación Exitosa)
 - **COMPILACIÓN EXITOSA**: Proyecto TFI compila correctamente
 - **ERRORES CORREGIDOS**:

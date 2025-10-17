@@ -56,22 +56,31 @@ Middleware en openFrameworks que integra un sistema de seguimiento de esqueleto 
    ./bin/TFI
    ```
 
-## ⚠️ Estado del Proyecto
+## ✅ Estado del Proyecto
 
-**EN DESARROLLO** - El proyecto está en fase de desarrollo inicial. Algunos módulos pueden tener errores de compilación que se están corrigiendo.
+**COMPILACIÓN EXITOSA** - El proyecto TFI compila correctamente y está listo para pruebas de funcionalidad.
 
 ### Módulos Implementados
 - ✅ Estructura base del proyecto
 - ✅ Configuración de ofxBox2d
 - ✅ Configuración de ofxOsc
-- ⚠️ Sistema de física (en corrección)
-- ⚠️ Sistema de partículas (en corrección)
-- ⚠️ Sistema de audio reactivo (en corrección)
+- ✅ Configuración de ofxMediaPipePython
+- ✅ Sistema de física básico
+- ✅ Sistema de partículas básico
+- ✅ Sistema de audio reactivo
+- ✅ Sistema de renderizado con FBO
+- ✅ Migración a nuevo proyecto openFrameworks
+- ✅ Compilación completa (framework AGL resuelto)
+- ✅ Métodos faltantes implementados (drawSkeleton, resize)
 - ⚠️ Integración con esqueleto (pendiente)
+- ⚠️ Pruebas de funcionalidad (pendiente)
 
 ### Comandos de Compilación
 
 ```bash
+# Navegar al directorio del proyecto
+cd nuevoOF/
+
 # Compilar el proyecto
 make
 
@@ -82,10 +91,11 @@ make Release
 make clean
 
 # Ejecutar la aplicación
-./bin/TFI
+cd bin/nuevoOF.app/Contents/MacOS/
+./nuevoOF
 
-# Ejecutar en modo Release
-./bin/TFIRelease
+# O alternativamente
+make RunRelease
 ```
 
 ## 🎮 Uso
@@ -205,7 +215,7 @@ El sistema genera logs detallados en la consola:
 
 Este proyecto es parte del trabajo de investigación del TFI.
 
-## 👥 Autor
+## 👥 Autor: Assiz Alcaraz Baxter
 
 Desarrollado como parte del Trabajo Final de Investigación (TFI) en la Universidad Nacional de las Artes.
 
