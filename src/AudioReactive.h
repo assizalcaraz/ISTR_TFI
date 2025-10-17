@@ -61,6 +61,7 @@ private:
     void updateEmissionRate();
     float smoothValue(float current, float target, float factor);
     
+public:
     // Implementación de ofBaseSoundOutput
     void audioOut(ofSoundBuffer& output) override;
 };

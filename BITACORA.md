@@ -317,3 +317,32 @@
 
 ---
 
+## PROYECTO TFI - INTEGRACIÓN SKELETON + FLOW FIELDS
+
+### 2025-01-27 (Fase 1 - Configuración Inicial)
+- **PROYECTO INICIADO**: TFI - Integración Skeleton + Flow Fields
+- **OBJETIVO**: Crear middleware que integre detección de esqueleto con sistema de partículas
+- **ARQUITECTURA DISEÑADA**: Sistema modular con física Box2D
+- **ESTADO**: Configuración inicial completada
+- **REPOSITORIO GIT**: Inicializado con commit inicial siguiendo convenciones METODOLOGIA_DESARROLLO.md
+- **COMMIT INICIAL**: e7c5b55 - "WIP: Configuración inicial del proyecto TFI - Integración Skeleton + Flow Fields"
+- **ARCHIVOS CREADOS**:
+  - `src/`: Código fuente del proyecto TFI
+  - `README.md`: Documentación principal actualizada
+  - `Makefile`: Configuración de compilación
+  - `addons.make`: Dependencias de addons
+- **FUNCIONALIDADES IMPLEMENTADAS**:
+  - Estructura base del proyecto openFrameworks
+  - Configuración de ofxBox2d para física
+  - Configuración de ofxOsc para comunicación
+  - Sistema de partículas básico
+  - Sistema de audio reactivo
+  - Sistema de renderizado con FBO
+- **PRÓXIMOS PASOS**:
+  - Corregir errores de compilación restantes
+  - Implementar integración con esqueleto
+  - Probar sistema de colisiones
+  - Implementar audio reactivo
+
+---
+

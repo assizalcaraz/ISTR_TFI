@@ -46,9 +46,9 @@ void PhysicsWorld::draw() {
     ofPopStyle();
 }
 
-void PhysicsWorld::createSkeleton(const SkeletonData& skeletonData) {
+void PhysicsWorld::updateSkeletonBodies(const SkeletonData& skeletonData) {
     // Limpiar esqueleto anterior
-    clearSkeleton();
+    clearSkeletonBodies();
     
     // Crear cabeza
     auto noseIt = skeletonData.joints.find("nose");
@@ -73,7 +73,7 @@ void PhysicsWorld::createSkeleton(const SkeletonData& skeletonData) {
     }
 }
 
-void PhysicsWorld::clearSkeleton() {
+void PhysicsWorld::clearSkeletonBodies() {
     skeletonCircles.clear();
     skeletonRects.clear();
 }

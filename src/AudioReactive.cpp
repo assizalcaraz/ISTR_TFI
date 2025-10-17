@@ -29,8 +29,8 @@ void AudioReactive::setup() {
     settings.setOutListener(this);
     settings.sampleRate = 44100;
     settings.bufferSize = 512;
-    settings.nInputChannels = 0;
-    settings.nOutputChannels = 2;
+    settings.numInputChannels = 0;
+    settings.numOutputChannels = 2;
     
     // Intentar inicializar el stream de audio
     try {
@@ -62,7 +62,7 @@ void AudioReactive::update() {
 
 void AudioReactive::analyzeSpectrum() {
     // Obtener espectro de audio
-    ofSoundGetSpectrum(spectrumSize, spectrum.data());
+    ofSoundGetSpectrum(spectrumSize);
     
     // Calcular nivel de audio general
     float sum = 0.0f;
@@ -111,7 +111,8 @@ void AudioReactive::updateWindForce() {
     ofVec2f targetWindForce(windIntensity + windVariation, 0);
     
     // Suavizar fuerza de viento
-    windForce = smoothValue(smoothedWindForce, targetWindForce, 0.05f);
+    windForce.x = smoothValue(smoothedWindForce.x, targetWindForce.x, 0.05f);
+    windForce.y = smoothValue(smoothedWindForce.y, targetWindForce.y, 0.05f);
     smoothedWindForce = windForce;
 }
 
