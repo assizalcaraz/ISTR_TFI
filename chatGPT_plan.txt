@@ -1,0 +1,168 @@
+¡Vamos! Te armo un plan compacto y accionable para tu tercer app (middleware) en openFrameworks que combine tu stickman (MediaPipe) + partículas audio-reactivas con colisiones tipo rigid body (silueta “sombra” que bloquea partículas).
+
+Qué usar (comprobado/soportable)
+
+ofxBox2d para cuerpos rígidos (círculos/cápsulas/polígonos) y mundo físico estable. 
+GitHub
++1
+
+LiquidFun (extensión de Box2D) si querés decenas de miles de partículas con choques “baratos”. 
+Stack Overflow
++3
+Google GitHub
++3
+GitHub
++3
+
+MediaPipe → OF: exportá los 33 keypoints por UDP/OSC o integrá tu wrapper; hay guías para streamear data fuera de MediaPipe. 
+GitHub
+
+Nature of Code para modelar steering/agents (perturbaciones, avoidance, flow fields) y entender cuándo conviene física vs. agentes. 
+Naturaleza del Código
+
+(Opcional) Repasar “Physics Libraries”/playlist para mentalidad Box2D en escenas creativas. 
+Naturaleza del Código
++1
+
+Arquitectura del middleware (OF 0.12.x)
+
+Módulos:
+
+SkeletonInput
+
+Recibe keypoints (UDP/OSC) o llama a tu ofxMediapipe.
+
+Suaviza (EMA) y arma segmentos con grosor (cápsulas) por cada hueso.
+
+PhysicsWorld (ofxBox2d o LiquidFun)
+
+Crea bodies cinemáticos para cada hueso: se mueven por setTransform, no por fuerzas (no “caen”).
+
+Alternativa: un polígono de torso + cápsulas en miembros.
+
+ParticleSystem
+
+Opción A (Box2D): partículas = b2Circle pequeños; gravedad + rebote.
+
+Opción B (LiquidFun): particleSystem con collision/filters + color/audio drive.
+
+AudioReactive
+
+FFT (ofxFft/ofxMaxim) → modula emisión, radio, viento o perturbaciones locales.
+
+Renderer
+
+FBO para dibujar silueta y partículas; overlay estético (glow/trails).
+
+Dos caminos de colisión (elegí según escala)
+Camino 1 — Física real con ofxBox2d (preciso, menos partículas)
+
+Representación del stickman: cápsulas (círculos + recta) por brazo, antebrazo, muslo, pierna; círculo para cabeza; caja/polígono para torso.
+
+Todos como bodies kinematic (setFixedRotation(true), setVelocityFromPosition() o setTransform() cada frame).
+
+Partículas como b2Circle (radio 2–4 px).
+
+Pros: colisión robusta “sólida”. Contras: ~miles, no decenas de miles.
+
+GitHub
+
+Camino 2 — Masivo con LiquidFun (rápido, miles–decenas de miles)
+
+Un b2ParticleSystem para “lluvia”.
+
+El stickman sigue siendo bodies rígidos (kinemáticos) en el mismo mundo → partículas chocan con bodies.
+
+Performance superior a miles de b2Circle sueltos. 
+GitHub
++1
+
+Nota: si querés “hombre-sombra” perfecto, mantené capsule colliders suficientemente densos para tapar huecos (ej.: hombro-torso).
+
+Esqueleto de actualización (pseudo-C++ OF)
+// setup
+box2d.init(); box2d.setGravity(0, 15); box2d.createGround();
+makeKinematicCapsule(upperArmL); /* ... todas las partes ... */
+
+#ifdef USE_LIQUIDFUN
+auto ps = createParticleSystem(box2d.getWorld(), radius=3.f, damping=0.2f);
+#endif
+
+// update (cada frame)
+skeleton.update();               // keypoints suavizados
+updateCapsuleFromJoints(upperArmL, p_shoulder, p_elbow, radius=12);
+updateCapsuleFromJoints(foreArmL,  p_elbow, p_wrist,  radius=10);
+// ...
+box2d.update();                  // física
+emitParticlesFromLine(topEdge, rate=audio.energy*R);  // lluvia audio-reactiva
+
+Detalles que hacen la diferencia
+
+Cápsulas “gorditas”: para una silueta continua, usá radios 10–18 px y solapá levemente segmentos (codo/hombro/cadera).
+
+Kinematic bodies para el stickman (no “duermen” ni los empuja la lluvia).
+
+Fricción/bounce: fixture->SetRestitution(0.2–0.4) para salpicado agradable; SetFriction(0.2).
+
+Filtros: si querés que ciertas partículas atraviesen (p. ej., “polvo”), jugá con categoryBits/maskBits.
+
+Audio drive: usa banda media-alta para “spray”; baja para viento lateral.
+
+Stability: cap el time step (1/60, vel/pos iterations p.ej. 8/3 Box2D; 3/1 en móviles).
+
+Escala Box2D: mapeá píxeles → metros (ej. 30 px = 1 m) para evitar jitter.
+
+Alternativa sin física (ultra-denso, look shader)
+
+Si sólo querés “no pasar por la sombra” sin choques elásticos:
+
+Rasterizá la silueta del stickman a un FBO A8 (blanco = sólido).
+
+Partículas en shader (ping-pong FBO); antes de avanzar, samplean alpha y “rebotan” con normal estimada por gradiente de SDF (signed-distance).
+
+Es ideal para 50k–200k partículas, pero es lógica ad-hoc (sin Box2D).
+(Esta vía toma ideas de “agents/steering” para el vector de evitación de obstáculos). 
+Naturaleza del Código
+
+Pipeline de integración con tus apps actuales
+
+Opción simple (recomendada): mantener Skeleton como proceso aparte y enviar keypoints por OSC/UDP → middleware OF. Menos acoplamiento y baja latencia. 
+GitHub
+
+Reusar tu sistema de audio-reactividad como addon/clase e inyectar audioState en ParticleEmitter.
+
+Checklist de implementación (paso a paso)
+
+Añadí ofxBox2d (o LiquidFun si vas por muchas partículas). 
+GitHub
++1
+
+Recibí keypoints (33 × (x,y,conf)) y suavizá (EMA o One-Euro filter).
+
+Construí cápsulas por miembro y caja de torso (cinemáticos).
+
+Emisor de “lluvia” en el top del viewport; gravedad + wind (del audio).
+
+Render: partículas primero, silueta encima en modo multiply o add suave para el look “sombra”.
+
+Tweaks: radios, restitution, densidad de emisión, filtros de colisión, damping.
+
+Optimización: pooling de partículas, limitar contacto report callbacks, y si usás LiquidFun, mantener radio único.
+
+Enlaces útiles (por si querés profundizar ahora)
+
+Autonomous Agents / Nature of Code (steering/evitar obstáculos). 
+Naturaleza del Código
+
+Physics Libraries (videos) para entender flujos creativos con motores. 
+YouTube
+
+ofxBox2d (repo/README + tutorial simple). 
+GitHub
++1
+
+LiquidFun (docs/guía) para partículas + cuerpos rígidos juntos. 
+Google GitHub
++1
+
+MediaPipe→UDP (ejemplo de streaming a apps externas).
