@@ -32,6 +32,7 @@ private:
     // Estado del audio
     bool audioReady;
     float audioLevel;
+    ofSoundStream soundStream;
     
     // Análisis de espectro
     vector<float> spectrum;
