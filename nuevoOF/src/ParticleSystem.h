@@ -20,8 +20,14 @@ public:
     // Emisión de partículas
     void emitBurst(int count);
     void emitAtPosition(float x, float y);
+    void emitRain(); // Nueva función para generar lluvia automática
     void setEmissionRate(float rate) { emissionRate = rate; }
     float getEmissionRate() const { return emissionRate; }
+    
+    // Configuración de lluvia
+    void setRainEnabled(bool enabled) { rainEnabled = enabled; }
+    void setRainIntensity(float intensity) { rainIntensity = intensity; }
+    void setRainWidth(float width) { rainWidth = width; }
     
     // Fuerzas externas
     void applyWindForce(const ofVec2f& windForce);
@@ -53,6 +59,13 @@ private:
     // Emisión
     float timeSinceLastEmission;
     float emissionInterval;
+    
+    // Lluvia automática
+    bool rainEnabled;
+    float rainIntensity;
+    float rainWidth;
+    float timeSinceLastRain;
+    float rainInterval;
     
     // Colores
     std::vector<ofColor> colorPalette;

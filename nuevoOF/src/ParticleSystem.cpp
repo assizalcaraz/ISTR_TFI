@@ -9,7 +9,12 @@ ParticleSystem::ParticleSystem()
     , particleLifetime(10.0f)
     , gravity(20.0f)
     , timeSinceLastEmission(0.0f)
-    , emissionInterval(1.0f / 60.0f) { // 60 FPS
+    , emissionInterval(1.0f / 60.0f) // 60 FPS
+    , rainEnabled(true)
+    , rainIntensity(0.5f)
+    , rainWidth(1.0f)
+    , timeSinceLastRain(0.0f)
+    , rainInterval(0.01f) { // Lluvia más frecuente
 }
 
 ParticleSystem::~ParticleSystem() {
@@ -29,7 +34,12 @@ void ParticleSystem::setup(PhysicsWorld* physicsWorld) {
 }
 
 void ParticleSystem::update() {
-    // Emitir partículas automáticamente
+    // Generar lluvia automática si está habilitada
+    if (rainEnabled) {
+        emitRain();
+    }
+    
+    // Emitir partículas automáticamente (menos frecuente)
     timeSinceLastEmission += ofGetLastFrameTime();
     if (timeSinceLastEmission >= emissionInterval && particles.size() < maxParticles) {
         emitBurst(1);
@@ -178,4 +188,41 @@ void ParticleSystem::emitParticle(float x, float y) {
 void ParticleSystem::updateParticlePhysics() {
     // La física se actualiza automáticamente por Box2D
     // Aquí podríamos añadir lógica adicional si fuera necesario
+}
+
+void ParticleSystem::emitRain() {
+    timeSinceLastRain += ofGetLastFrameTime();
+    
+    if (timeSinceLastRain >= rainInterval && particles.size() < maxParticles) {
+        // Generar partículas de lluvia en toda la parte superior de la pantalla
+        int numRainDrops = (int)(rainIntensity * 10.0f); // Intensidad de lluvia
+        
+        for (int i = 0; i < numRainDrops && particles.size() < maxParticles; i++) {
+            // Posición aleatoria en la parte superior de la pantalla
+            float x = ofRandom(0, ofGetWidth());
+            float y = -10; // Empezar arriba de la pantalla
+            
+            // Crear partícula de lluvia
+            auto particle = make_shared<ofxBox2dCircle>();
+            particle->setPhysics(0.5f, 0.1f, 0.05f); // Más liviana que las partículas normales
+            particle->setup(physicsWorld->getBox2d().getWorld(), 
+                           x / PhysicsWorld::PIXELS_PER_METER, 
+                           y / PhysicsWorld::PIXELS_PER_METER, 
+                           (particleSize * 0.7f) / PhysicsWorld::PIXELS_PER_METER); // Más pequeña
+            
+            // Aplicar velocidad hacia abajo (más rápida que las partículas normales)
+            float rainSpeed = gravity * 1.5f; // Lluvia más rápida
+            particle->setVelocity(0, rainSpeed / PhysicsWorld::PIXELS_PER_METER);
+            
+            // Añadir a la lista
+            particles.push_back(particle);
+            particleAges.push_back(0.0f);
+            
+            // Color azul/gris para la lluvia
+            ofColor rainColor = ofColor(100, 150, 255, 180);
+            particleColors.push_back(rainColor);
+        }
+        
+        timeSinceLastRain = 0.0f;
+    }
 }

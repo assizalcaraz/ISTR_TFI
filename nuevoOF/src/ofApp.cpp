@@ -104,6 +104,10 @@ void ofApp::drawDebugInfo(){
     ofDrawBitmapString("R - Reiniciar Partículas", 10, y);
     y += 15;
     ofDrawBitmapString("SPACE - Emitir Partículas", 10, y);
+    y += 15;
+    ofDrawBitmapString("CLICK - Lanzar Tren de Partículas", 10, y);
+    y += 15;
+    ofDrawBitmapString("L - Activar/Desactivar Lluvia", 10, y);
     
     ofPopStyle();
 }
@@ -132,6 +136,15 @@ void ofApp::keyPressed(int key){
             particleSystem.emitBurst(10);
             break;
             
+        case 'l':
+        case 'L':
+            // Alternar lluvia automática
+            static bool rainEnabled = true;
+            rainEnabled = !rainEnabled;
+            particleSystem.setRainEnabled(rainEnabled);
+            ofLogNotice("ofApp") << "Lluvia " << (rainEnabled ? "activada" : "desactivada");
+            break;
+            
         case OF_KEY_ESC:
             ofExit();
             break;
@@ -155,8 +168,16 @@ void ofApp::mouseDragged(int x, int y, int button){
 
 //--------------------------------------------------------------
 void ofApp::mousePressed(int x, int y, int button){
-    // Emitir partículas en la posición del mouse
-    particleSystem.emitAtPosition(x, y);
+    // Lanzar tren de partículas vertical desde arriba hacia abajo
+    int numParticles = 20; // Número de partículas en el tren
+    float spacing = 8.0f; // Espaciado entre partículas
+    
+    for (int i = 0; i < numParticles; i++) {
+        float trainY = -50 - (i * spacing); // Empezar arriba de la pantalla
+        particleSystem.emitAtPosition(x, trainY);
+    }
+    
+    ofLogNotice("ofApp") << "Tren de partículas lanzado en (" << x << ", " << y << ")";
 }
 
 //--------------------------------------------------------------
