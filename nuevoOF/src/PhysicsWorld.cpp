@@ -142,3 +142,33 @@ float PhysicsWorld::calculateDistance(const ofVec2f& p1, const ofVec2f& p2) {
 float PhysicsWorld::calculateAngle(const ofVec2f& p1, const ofVec2f& p2) {
     return atan2(p2.y - p1.y, p2.x - p1.x);
 }
+
+void PhysicsWorld::drawSkeleton() {
+    ofPushStyle();
+    ofSetColor(255, 0, 0, 100); // Red for skeleton bodies
+    
+    // Dibujar círculos del esqueleto
+    for (auto& circle : skeletonCircles) {
+        if (circle && circle->isBody()) {
+            ofVec2f pos = metersToPixels(circle->getPosition());
+            float radius = metersToPixels(circle->getRadius());
+            ofDrawCircle(pos, radius);
+        }
+    }
+    
+    // Dibujar rectángulos del esqueleto
+    for (auto& rect : skeletonRects) {
+        if (rect && rect->isBody()) {
+            ofVec2f pos = metersToPixels(rect->getPosition());
+            ofVec2f size = metersToPixels(ofVec2f(rect->getWidth(), rect->getHeight()));
+            ofDrawRectangle(pos - size/2, size.x, size.y);
+        }
+    }
+    
+    ofPopStyle();
+}
+
+void PhysicsWorld::resize(int width, int height) {
+    // Recrear los límites del mundo Box2D
+    box2d.createBounds(0, 0, width, height);
+}
