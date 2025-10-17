@@ -9,6 +9,8 @@ Middleware en openFrameworks que integra un sistema de seguimiento de esqueleto 
 - ✅ **Seguimiento de Esqueleto**: Recepción de 33 keypoints vía OSC
 - ✅ **Física Realista**: Motor de física Box2D para colisiones
 - ✅ **Partículas Interactivas**: Sistema de partículas que chocan con el esqueleto
+- ✅ **Lluvia Automática**: Generación continua de partículas de lluvia en toda la pantalla
+- ✅ **Trenes de Partículas**: Click para lanzar trenes verticales de partículas
 - ✅ **Reactividad de Audio**: Análisis de espectro para modular parámetros
 - ✅ **Renderizado Avanzado**: FBOs para efectos visuales
 - ✅ **Arquitectura Modular**: Clases separadas para cada funcionalidad
@@ -106,7 +108,8 @@ make RunRelease
 - **P**: Mostrar/Ocultar cuerpos físicos
 - **R**: Reiniciar sistema de partículas
 - **SPACE**: Emitir ráfaga de partículas
-- **Click**: Emitir partícula en posición del mouse
+- **L**: Activar/Desactivar lluvia automática
+- **CLICK**: Lanzar tren de partículas vertical
 - **ESC**: Salir de la aplicación
 
 ### Configuración OSC
